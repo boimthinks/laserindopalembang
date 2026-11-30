@@ -9,7 +9,7 @@ imgalt: "Plat nomor rumah akrilik dan plat nama cluster terpasang di pagar perum
 imgPrompt: "Photorealistic photo of ##srifika## installing an acrylic house number plate on a newly built house gate in a Palembang housing cluster, a box of finished number plates beside her, in ##workshop##, late afternoon light, documentary photography"
 pengantar: "Developer perumahan biasanya memesan plat nomor rumah di menit terakhir, setelah pagar terpasang dan pembeli mulai menanyakan alamat. Padahal pemesanan massal untuk satu cluster butuh perencanaan berbeda dengan pesanan satuan. Artikel ini membahas spesifikasi, urutan kerja, dan hal yang perlu disiapkan developer agar plat nomor dan plat nama cluster selesai sebelum serah terima."
 kesimpulan: "Pemesanan plat nomor untuk satu cluster bukan sekadar menggandakan pesanan satuan. Yang menentukan hasil adalah keseragaman ukuran, kesiapan daftar nomor, dan jadwal produksi yang tidak bertabrakan dengan pekerjaan lain di lokasi. Kalau Anda mengelola proyek perumahan di Palembang, kirim jumlah unit dan tanggal serah terima ke WhatsApp 0852-1511-1125. Kami susun jadwal produksi per batch supaya plang bisa dipasang bertahap mengikuti progres pembangunan."
-published: false
+published: true
 faq:
   - question: "Berapa jumlah minimum pemesanan plat nomor rumah untuk satu cluster?"
     answer: "Tidak ada minimum yang kaku, tetapi pemesanan mulai 20 unit biasanya lebih efisien karena tata letak potong bisa disusun dalam satu lembaran akrilik sehingga sisa bahan berkurang. Untuk pesanan di bawah 20 unit, kami tetap melayani dengan harga satuan. Yang paling menentukan biaya sebenarnya bukan jumlah, melainkan keragaman ukuran dan desain."
