@@ -9,7 +9,7 @@ imgalt: "Plakat akrilik bening dengan grafir nama dan logo hasil mesin laser CO2
 imgPrompt: "Photorealistic photo of ##srifika## holding a finished engraved clear acrylic award plaque with frosted lettering, edge-lit by a small LED base, in ##workshop##, Palembang, macro detail on the frosted engraving, documentary photography"
 pengantar: "Banyak orang menyebut semua pekerjaan akrilik sebagai cutting, padahal ada dua proses berbeda yang sering dipesan bersamaan. Potong memisahkan bentuk dari lembaran, sedangkan grafir mengikis permukaan tanpa menembus. Perbedaannya menentukan hasil akhir, kekuatan, dan biaya. Artikel ini menjelaskan kapan sebaiknya memakai grafir dan apa yang perlu disiapkan sebelum memesan plakat atau signage akrilik."
 kesimpulan: "Grafir akrilik memberi hasil buram di permukaan bening, sehingga tulisan terbaca tanpa menembus bahan. Untuk plakat, souvenir, dan panel signage berlapis, teknik ini lebih tepat daripada potong tembus. Kuncinya ada pada jenis akrilik, kedalaman ukir, dan arah pencahayaan. Kalau Anda butuh plakat atau panel grafir untuk kantor, sekolah, atau acara, kirim ukuran dan teksnya ke WhatsApp 0852-1511-1125. Kami kirim contoh hasil grafir sebelum produksi."
-published: false
+published: true
 faq:
   - question: "Apa beda grafir akrilik dan potong akrilik?"
     answer: "Potong akrilik memakai sinar laser untuk menembus lembaran mengikuti garis, sehingga bentuk terlepas dari bahan induknya. Grafir hanya mengikis sebagian permukaan sehingga muncul bekas buram tanpa menembus. Pada mesin laser CO2, keduanya bisa dikerjakan dalam satu file dengan pengaturan daya berbeda, biasanya potong memakai daya penuh dan grafir memakai daya rendah dengan kecepatan tinggi."
