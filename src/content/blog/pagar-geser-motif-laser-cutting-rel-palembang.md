@@ -9,7 +9,7 @@ imgalt: "Pagar geser besi motif laser cutting terpasang di halaman ruko Palemban
 imgPrompt: "Photorealistic photo of ##srifika## pushing open a laser cut sliding gate with geometric steel pattern at a Palembang shophouse driveway, close view of the track and rollers on the ground, in ##workshop##, bright afternoon, documentary photography"
 pengantar: "Pagar geser sering dipilih karena halaman sempit di depan ruko di Palembang tidak cukup untuk daun pagar yang membuka ke luar. Masalahnya, pagar geser jauh lebih menuntut pada bagian yang tidak terlihat, yaitu rel, roda, dan penahan ujung. Kalau bagian itu diabaikan, pagar motif yang bagus akan berat dan macet dalam setahun. Artikel ini membahas titik kritisnya."
 kesimpulan: "Pagar geser motif laser cutting bertumpu pada rel dan roda, bukan pada motifnya. Lebar bidang menentukan ukuran rel, jumlah roda, dan kebutuhan penahan ujung. Untuk bidang di atas empat meter, dua roda per sisi bawah sudah tidak cukup. Kalau halaman Anda sempit dan butuh pagar geser, kirim ukuran lebar bukaan serta foto lokasi ke WhatsApp 0852-1511-1125. Kami hitung kebutuhan rel dan aksesorinya sebelum motif dipilih."
-published: false
+published: true
 faq:
   - question: "Berapa lebar maksimal pagar geser motif laser cutting untuk rumah di Palembang?"
     answer: "Untuk rumah, lebar bukaan yang masih nyaman berada di kisaran tiga sampai enam meter. Di atas enam meter, bobot pagar bertambah dan kebutuhan rel serta roda ikut naik. Untuk bukaan di atas delapan meter, kami biasanya menyarankan dua daun geser atau pagar lipat, karena satu bidang panjang lebih mudah terpuntir dan relnya lebih cepat aus."
