@@ -2,14 +2,14 @@
 title: "Teralis Jendela Motif Laser Cutting"
 titleSeo: "Teralis Jendela Minimalis Laser Cutting Palembang Aman"
 excerpt: "Cara memilih teralis jendela minimalis laser cutting di Palembang, dari jarak jeruji, ukuran plat, sampai jenis bukaan agar aman dan tidak pengap."
-date: "3 Desember 2026"
+date: "4 Desember 2026"
 topik: "panduan"
 imgurl: "/img/blog/teralis-jendela-minimalis-laser-cutting-palembang.webp"
 imgalt: "Teralis jendela minimalis motif laser cutting terpasang di rumah Palembang dengan cat hitam doff"
 imgPrompt: "Photorealistic photo of ##srifika## measuring a laser cut steel window grille with geometric pattern installed on a modern Palembang house window, morning light through the pattern onto the floor, in ##workshop##, documentary photography"
 pengantar: "Teralis jendela punya dua pekerjaan sekaligus, yaitu mengamankan bukaan dan tidak merusak tampak rumah. Dua pekerjaan itu sering bertabrakan. Teralis yang terlalu rapat terasa seperti kurungan, sedangkan yang terlalu terbuka tidak menghalangi apa pun. Motif laser cutting memberi jalan tengah, asalkan jarak dan ukurannya dihitung. Artikel ini membahas hitungan itu."
 kesimpulan: "Teralis laser cutting yang aman bergantung pada tiga hal, yaitu jarak celah yang tidak bisa dilewati tangan, ketebalan plat yang tidak mudah dibengkokkan, dan pola yang tidak menutup cahaya. Motif rapat belum tentu lebih aman kalau celahnya lebar. Kalau Anda ingin memasang teralis pada jendela rumah atau ruko, kirim ukuran tiap jendela dan foto tampak depannya ke WhatsApp 0852-1511-1125. Kami buatkan pola yang menyesuaikan proporsi bukaannya."
-published: false
+published: true
 faq:
   - question: "Berapa jarak celah maksimal pada teralis jendela agar tetap aman?"
     answer: "Celah pada teralis sebaiknya tidak lebih dari sekitar 10 cm, supaya tangan tidak bisa masuk dan jari tidak bisa menjangkau gagang jendela dari luar. Motif laser cutting memungkinkan celah yang seragam di seluruh bidang, berbeda dengan teralis jeruji yang celahnya bergantung pada jarak antar batang. Kami memeriksa celah pada gambar sebelum produksi."

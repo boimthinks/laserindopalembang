@@ -135,7 +135,7 @@ Setiap kali menjalankan tugas penulisan harian:
   - *Target Keyword:* jasa cutting plat untuk bengkel las, jasa potong besi custom, cutting plat per lembar
   - *Fokus:* Sinergi B2B: bengkel las tidak perlu investasi mesin mahal, cukup subkontrak motif ke Laserindo Palembang untuk menambah portofolio pagar mewah.
 
-- [ ] **Hari 21:** `Subkontrak Cutting ACP dan Akrilik untuk Kontraktor Reklame dan Advertising`
+- [x] **Hari 21:** `Subkontrak Cutting ACP dan Akrilik untuk Kontraktor Reklame dan Advertising` (Draft: 4 Desember 2026, Slug: `subkontrak-cutting-acp-akrilik-advertising-palembang`)
   - *Slug Rencana:* `subkontrak-cutting-acp-akrilik-advertising-palembang`
   - *Target Keyword:* jasa cutting ACP untuk kontraktor reklame, jasa potong akrilik huruf timbul, jasa cutting akrilik partai besar
   - *Fokus:* Kecepatan produksi deadline ketat tender advertising, toleransi presisi tinggi, dan skema harga khusus rekanan bisnis.
@@ -169,17 +169,17 @@ Setiap kali menjalankan tugas penulisan harian:
   - *Target Keyword:* jasa laser cutting Sukarami, jasa laser cutting Palembang, workshop laser cutting Talang Jambe
   - *Fokus:* Aksesibilitas workshop di Talang Jambe Sukarami, kemudahan bongkar muat plat lembaran besar tanpa hambatan jalan kota.
 
-- [ ] **Hari 28:** `Layanan Laser Cutting Plat Besi dan Kanopi untuk Wilayah Banyuasin dan Sekitarnya`
+- [x] **Hari 28:** `Layanan Laser Cutting Plat Besi dan Kanopi untuk Wilayah Banyuasin dan Sekitarnya` (Draft: 5 Desember 2026, Slug: `layanan-laser-cutting-plat-kanopi-banyuasin`)
   - *Slug Rencana:* `layanan-laser-cutting-plat-kanopi-banyuasin`
   - *Target Keyword:* jasa CNC router Banyuasin, laser cutting plat besi Banyuasin, kanopi laser cutting
   - *Fokus:* Jangkauan survey dan pemasangan ke perumahan Talang Kelapa, Kenten Laut, Tanjung Lago, hingga Pangkalan Balai.
 
-- [ ] **Hari 29:** `Jasa Laser Cutting Plat Pagar dan Ornamen untuk Wilayah Prabumulih`
+- [x] **Hari 29:** `Jasa Laser Cutting Plat Pagar dan Ornamen untuk Wilayah Prabumulih` (Draft: 6 Desember 2026, Slug: `jasa-laser-cutting-pagar-ornamen-prabumulih`)
   - *Slug Rencana:* `jasa-laser-cutting-pagar-ornamen-prabumulih`
   - *Target Keyword:* jasa laser cutting Prabumulih, pagar laser cutting Prabumulih, jasa potong plat motif
   - *Fokus:* Solusi fabrikasi panel ornamen dan pagar potong laser siap rakit dengan pengiriman aman ke Kota Prabumulih.
 
-- [ ] **Hari 30:** `Pengiriman Panel Laser Cutting dan Ornamen ke Muara Enim dan Lahat`
+- [x] **Hari 30:** `Pengiriman Panel Laser Cutting dan Ornamen ke Muara Enim dan Lahat` (Draft: 7 Desember 2026, Slug: `pengiriman-panel-laser-cutting-muara-enim-lahat`)
   - *Slug Rencana:* `pengiriman-panel-laser-cutting-muara-enim-lahat`
   - *Target Keyword:* jasa cutting plat Muara Enim, jasa laser cutting Sumatera Selatan
   - *Fokus:* Proteksi kemasan packing kayu khusus untuk ekspedisi plat logam jarak jauh ke kawasan industri/pertambangan Muara Enim & Lahat.
@@ -189,7 +189,15 @@ Setiap kali menjalankan tugas penulisan harian:
   - *Target Keyword:* jasa cutting plat nomor rumah, jasa potong akrilik untuk nomor rumah, ornamen pagar custom
   - *Fokus:* Paket pemesanan massal untuk developer cluster perumahan baru di Seberang Ulu, Jakabaring, Alang-Alang Lebar, dan Gandus.
 
-- [ ] **Hari 32:** `Mengapa Memilih Sriwijaya Grafika & Laserindo Palembang — Dedikasi Sejak 2008`
+- [x] **Hari 32:** `Mengapa Memilih Sriwijaya Grafika & Laserindo Palembang — Dedikasi Sejak 2008` (Draft: 8 Desember 2026, Slug: `mengapa-memilih-sriwijaya-grafika-laserindo-palembang`)
   - *Slug Rencana:* `mengapa-memilih-sriwijaya-grafika-laserindo-palembang`
   - *Target Keyword:* jasa laser cutting Palembang, cutting laser Palembang, jasa CNC router Palembang
   - *Fokus:* Otoritas brand, rekam jejak 16+ tahun sejak 2008, workshop 3 jenis mesin terpadu, garansi 1 tahun, dan misi sosial pemberdayaan tenaga kerja inklusif.
+
+---
+
+### Tambahan Batch Draft Desember 2026
+
+- [x] **Hari 33:** `Pagar Lipat Motif Laser Cutting untuk Ruko Palembang` (Draft: 9 Desember 2026, Slug: `pagar-lipat-motif-laser-cutting-ruko-palembang`)
+  - *Target Keyword:* pagar lipat laser cutting, folding gate motif besi, pagar lipat ruko Palembang
+  - *Fokus:* Jumlah daun dan rel atas sebagai penentu utama, ketebalan plat 1,4 mm untuk getaran harian, serta perawatan rel agar tidak macet.
