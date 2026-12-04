@@ -2,14 +2,14 @@
 title: "Subkontrak Cutting ACP dan Akrilik"
 titleSeo: "Subkontrak Cutting ACP dan Akrilik untuk Kontraktor Reklame Palembang"
 excerpt: "Skema subkontrak cutting ACP dan akrilik untuk kontraktor reklame di Palembang, dari toleransi potong, syarat file, sampai pembagian kerjanya."
-date: "4 Desember 2026"
+date: "5 Desember 2026"
 topik: "panduan"
 imgurl: "/img/blog/subkontrak-cutting-acp-akrilik-advertising-palembang.webp"
 imgalt: "Panel ACP dan akrilik hasil potong CNC router dan laser CO2 ditumpuk rapi di meja kerja workshop Palembang"
 imgPrompt: "Photorealistic photo of ##srifika## checking a stack of freshly cut ACP panels and clear acrylic signage pieces on a workbench in ##workshop##, Palembang, holding a digital caliper, clean edges visible, documentary photography, warm workshop lighting"
 pengantar: "Kontraktor reklame di Palembang sering menang tender dengan tenggat yang tidak masuk akal. Desain disetujui pekan ini, pemasangan diminta minggu depan. Di titik itu, keputusan paling menentukan bukan harga, melainkan siapa yang memotong panel dan seberapa cepat panel itu bisa dirakit."
 kesimpulan: "Subkontrak cutting bekerja kalau pembagian kerjanya jelas sejak awal. Anda memegang desain, komunikasi klien, dan pemasangan. Kami memegang pemotongan presisi, pengecekan file, dan pengiriman panel siap rakit. Untuk membahas volume dan jadwal produksi reklame Anda, kirim daftar ukuran dan tenggat pemasangan ke WhatsApp 0852-1511-1125."
-published: false
+published: true
 faq:
   - question: "Apa bedanya subkontrak cutting dengan membeli produk jadi?"
     answer: "Subkontrak cutting berarti kami hanya mengerjakan pemotongan sesuai file Anda, sementara desain, rangka, dan pemasangan tetap di tangan kontraktor. Produk jadi berarti kami mengerjakan seluruh fabrikasi termasuk rangka dan finishing. Subkontrak cocok untuk kontraktor yang sudah punya tim pasang dan ingin mengontrol hasil akhir sendiri."
