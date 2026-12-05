@@ -2,14 +2,14 @@
 title: "Cutting Plat dan Kanopi Banyuasin"
 titleSeo: "Layanan Laser Cutting Plat Besi dan Kanopi untuk Banyuasin"
 excerpt: "Layanan cutting plat besi dan kanopi laser cutting untuk Banyuasin, dari jarak angkut, pengukuran jarak jauh, sampai panel siap rakit."
-date: "5 Desember 2026"
+date: "6 Desember 2026"
 topik: "panduan"
 imgurl: "/img/blog/layanan-laser-cutting-plat-kanopi-banyuasin.webp"
 imgalt: "Panel kanopi laser cutting bermotif geometris dipasang pada carport rumah di kawasan Banyuasin"
 imgPrompt: "Photorealistic photo of ##srifika## inspecting a laser cut steel canopy panel with geometric pattern laid on sawhorses in ##workshop##, Palembang, tape measure in hand, panel ready for delivery to Banyuasin, documentary photography"
 pengantar: "Banyuasin bukan satu titik di peta. Dari Talang Kelapa sampai Pangkalan Balai, jaraknya berubah dan kondisi jalannya juga berubah. Bagi pemilik rumah yang memesan pagar atau kanopi laser cutting, jarak ini bukan sekadar soal ongkos kirim, tetapi soal siapa yang mengukur dan siapa yang memasang."
 kesimpulan: "Pekerjaan laser cutting untuk Banyuasin paling aman dikerjakan dengan dua kunjungan, yaitu pengukuran dan pemasangan, sementara pemotongan berlangsung di workshop. Kalau Anda sedang menyiapkan rumah atau ruko di kawasan Banyuasin, kirim alamat dan foto bidang yang akan dipasangi ke WhatsApp 0852-1511-1125. Kami hitung kebutuhan panel dan jadwal angkutnya lebih dulu."
-published: false
+published: true
 faq:
   - question: "Apakah laserindo melayani pengukuran sampai ke Banyuasin?"
     answer: "Ya, kami melayani pengukuran ke kawasan Banyuasin seperti Talang Kelapa, Kenten Laut, Tanjung Lago, dan Pangkalan Balai. Untuk lokasi yang jauh, pengukuran digabung dengan jadwal pengiriman agar biaya perjalanan tidak dihitung dua kali. Sebelumnya kami minta foto dan ukuran kasar supaya kunjungan pertama sudah membawa bahan pertimbangan."
