@@ -2,14 +2,14 @@
 title: "Pagar dan Ornamen untuk Prabumulih"
 titleSeo: "Jasa Laser Cutting Pagar dan Ornamen untuk Wilayah Prabumulih"
 excerpt: "Jasa laser cutting pagar dan ornamen untuk wilayah Prabumulih, membahas panel siap rakit, pengiriman aman, dan biaya jasa potong per meter persegi."
-date: "6 Desember 2026"
+date: "7 Desember 2026"
 topik: "panduan"
 imgurl: "/img/blog/jasa-laser-cutting-pagar-ornamen-prabumulih.webp"
 imgalt: "Panel pagar laser cutting motif geometris dan ornamen besi siap dikirim ke Prabumulih"
 imgPrompt: "Photorealistic photo of ##srifika## stacking a finished laser cut steel gate panel with floral ornament next to smaller ornament panels on racks in ##workshop##, Palembang, gloves on, panel bound for Prabumulih, documentary photography"
 pengantar: "Prabumulih punya cukup banyak bengkel las, tetapi belum banyak workshop yang punya mesin cutting presisi. Karena itu, banyak pemilik rumah dan pengrajin di sana memesan panel motif yang sudah jadi, lalu merakit dan memasangnya sendiri dengan bengkel langganan."
 kesimpulan: "Memesan panel pagar dan ornamen siap rakit dari Palembang bisa lebih hemat daripada memaksakan potong manual, asalkan ukuran dan file sudah pasti. Untuk Prabumulih, kami banyak melayani pengiriman panel tanpa pemasangan. Kirim kebutuhan ukuran Anda ke WhatsApp 0852-1511-1125 dan kami hitung jasa potongnya lebih dulu."
-published: false
+published: true
 faq:
   - question: "Bisakah hanya memesan panel motif tanpa pemasangan untuk Prabumulih?"
     answer: "Bisa. Kami menyebutnya skema panel siap rakit. Anda menerima panel motif yang sudah dipotong presisi dan dikemas, lalu perakitan rangka serta pemasangan dikerjakan bengkel las di Prabumulih. Skema ini sering dipilih karena biaya angkut panel jauh lebih ringan daripada mengirim tim pemasang dari Palembang."
