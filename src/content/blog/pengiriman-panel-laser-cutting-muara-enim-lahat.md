@@ -2,14 +2,14 @@
 title: "Kirim Panel ke Muara Enim"
 titleSeo: "Pengiriman Panel Laser Cutting ke Muara Enim dan Lahat"
 excerpt: "Cara pengiriman panel laser cutting dan ornamen besi ke Muara Enim dan Lahat, mulai dari peti kayu, pelindung sudut, sampai pengecekan barang saat tiba."
-date: "7 Desember 2026"
+date: "8 Desember 2026"
 topik: "panduan"
 imgurl: "/img/blog/pengiriman-panel-laser-cutting-muara-enim-lahat.webp"
 imgalt: "Panel ornamen besi hasil laser cutting dikemas dengan peti kayu untuk pengiriman ke Muara Enim dan Lahat"
 imgPrompt: "Photorealistic photo of ##srifika## checking a wooden crate holding laser cut metal ornament panels being prepared for shipping in ##workshop##, Palembang, protective foam corners visible, freight labels on crate, documentary photography"
 pengantar: "Mengirim panel laser cutting ke Muara Enim atau Lahat berbeda dengan mengirim barang ke dalam kota. Perjalanan berjam-jam di jalan lintas penuh lubang bisa membengkokkan panel yang tidak dikemas dengan benar. Karena itu, kemasan sering lebih menentukan daripada harga potongnya."
 kesimpulan: "Panel yang sampai ke Muara Enim atau Lahat dalam keadaan utuh selalu berasal dari persiapan kemasan sebelum berangkat, bukan dari keberuntungan di jalan. Untuk pesanan luar kota, kirim ukuran, jumlah panel, dan alamat tujuan ke WhatsApp 0852-1511-1125. Kami hitung biaya potong dan kemasan sekaligus sebelum produksi dimulai."
-published: false
+published: true
 faq:
   - question: "Bagaimana panel laser cutting dikemas untuk pengiriman ke Muara Enim dan Lahat?"
     answer: "Panel dikemas dalam posisi berdiri di dalam peti kayu ringan dengan sekat di antaranya, atau diikat pada rak penahan di dalam bak kendaraan. Setiap sudut panel diberi pelindung karton tebal, dan bagian bermotif halus dilapisi lembaran penyekat agar tidak saling menggesek sepanjang perjalanan."
