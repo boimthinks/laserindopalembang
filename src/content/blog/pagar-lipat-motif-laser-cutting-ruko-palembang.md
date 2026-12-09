@@ -9,7 +9,7 @@ imgalt: "Pagar lipat motif laser cutting terpasang pada muka ruko di Palembang d
 imgPrompt: "Photorealistic photo of ##srifika## pulling a folding gate with laser cut geometric motif at the entrance of a shophouse in Palembang, late afternoon light, gate partly folded, in ##workshop##, documentary photography"
 pengantar: "Ruko di Palembang punya satu ciri yang tidak dimiliki rumah tinggal, yaitu muka bangunan yang harus bisa dibuka lebar pada pagi hari dan ditutup rapat pada malam hari. Pagar lipat menjawab kebutuhan itu, asalkan jumlah daun dan relnya dihitung untuk lebar bukaan yang sebenarnya."
 kesimpulan: "Pagar lipat yang enak dipakai bukan yang paling banyak daunnya, melainkan yang jumlah daun dan relnya sesuai lebar bukaan. Kalau muka ruko Anda akan dipasangi pagar lipat bermotif, kirim ukuran bukaan dan tinggi muka bangunan ke WhatsApp 0852-1511-1125. Kami hitung jumlah daun dan kebutuhan relnya sebelum produksi."
-published: false
+published: true
 faq:
   - question: "Berapa lebar bukaan maksimal yang masih nyaman memakai pagar lipat?"
     answer: "Untuk satu set pagar lipat tanpa penyangga tengah, lebar bukaan yang masih nyaman adalah sekitar empat sampai lima meter. Di atas lima meter, daun menjadi terlalu banyak dan berat saat didorong, sehingga lebih baik dipecah menjadi dua set dengan tiang tengah atau memakai pagar geser."

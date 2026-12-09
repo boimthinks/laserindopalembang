@@ -201,3 +201,15 @@ Setiap kali menjalankan tugas penulisan harian:
 - [x] **Hari 33:** `Pagar Lipat Motif Laser Cutting untuk Ruko Palembang` (Draft: 9 Desember 2026, Slug: `pagar-lipat-motif-laser-cutting-ruko-palembang`)
   - *Target Keyword:* pagar lipat laser cutting, folding gate motif besi, pagar lipat ruko Palembang
   - *Fokus:* Jumlah daun dan rel atas sebagai penentu utama, ketebalan plat 1,4 mm untuk getaran harian, serta perawatan rel agar tidak macet.
+
+- [x] **Hari 34:** `Gapura Perumahan Motif Laser Cutting` (Draft: 10 Desember 2026, Slug: `gapura-perumahan-motif-laser-cutting-palembang`)
+  - *Target Keyword:* gapura perumahan laser cutting, gerbang cluster besi motif, gapura perumahan Palembang
+  - *Fokus:* Gerbang masuk cluster dihitung per unit karena lebar bukaan 6 sampai 8 meter, beban ditumpu rel dan roda, tiang serta pondasi rel menjadi penentu umur gerbang, dan nama perumahan dipotong plat agar tidak ada huruf lepas.
+
+- [x] **Hari 35:** `Display Akrilik Custom untuk UMKM` (Draft: 11 Desember 2026, Slug: `display-akrilik-custom-umkm-palembang`)
+  - *Target Keyword:* display akrilik custom, jasa potong akrilik display, rak akrilik UMKM Palembang
+  - *Fokus:* Ketebalan akrilik menurut ukuran rak (3 mm, 5 mm, 8 sampai 10 mm), beda akrilik cast dan extruded saat dipotong laser CO2, sambungan lidah alur untuk display bongkar pasang bazar, serta simulasi biaya Rp 4.000 per menit.
+
+- [x] **Hari 36:** `Pintu Besi Motif Laser Cutting` (Draft: 12 Desember 2026, Slug: `pintu-besi-motif-laser-cutting-palembang`)
+  - *Target Keyword:* pintu besi motif laser cutting, pintu laser cutting Palembang, pintu besi minimalis motif
+  - *Fokus:* Pintu bukan pagar yang diberi engsel, area motif dibatasi 20 sampai 30 persen dan dijauhkan dari kunci serta handle, rangka hollow 4x4 dengan penguat diagonal, tiga sampai empat engsel bearing, dan karat sisi dalam yang sering tidak dicat.

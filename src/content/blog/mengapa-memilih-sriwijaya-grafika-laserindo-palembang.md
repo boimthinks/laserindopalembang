@@ -2,14 +2,14 @@
 title: "Kenapa Memilih Laserindo Palembang"
 titleSeo: "Mengapa Memilih Sriwijaya Grafika dan Laserindo Palembang"
 excerpt: "Alasan memilih Laserindo Palembang untuk jasa laser cutting, dilihat dari tiga lini mesin, toleransi potong, garansi, dan pengalaman sejak 2008."
-date: "8 Desember 2026"
+date: "9 Desember 2026"
 topik: "kabar"
 imgurl: "/img/blog/mengapa-memilih-sriwijaya-grafika-laserindo-palembang.webp"
 imgalt: "Tiga mesin cutting fiber laser, CNC router, dan laser CO2 di workshop Laserindo Palembang"
 imgPrompt: "Photorealistic photo of ##srifika## standing between a fiber laser machine and a CNC router table in ##workshop##, Palembang, pointing at a finished steel panel, industrial lighting with orange accents, documentary photography"
 pengantar: "Memilih workshop laser cutting di Palembang biasanya dimulai dari pertanyaan yang salah, yaitu siapa yang paling murah. Padahal pekerjaan logam yang salah ukuran atau salah finishing akan memakan biaya perbaikan jauh lebih besar daripada selisih harga awal. Ada baiknya melihat apa yang sebenarnya menentukan hasil akhir."
 kesimpulan: "Workshop yang tepat bukan yang menjanjikan harga termurah, melainkan yang bisa menjelaskan mesin, ukuran, dan batas kemampuannya dengan jelas. Kalau Anda ingin melihat langsung proses potong dan hasil tepinya, silakan atur kunjungan ke workshop Talang Jambe lewat WhatsApp 0852-1511-1125. Konsultasi dan mockup 3D tidak dikenakan biaya."
-published: false
+published: true
 faq:
   - question: "Apa hubungan Laserindo Palembang dengan Sriwijaya Grafika?"
     answer: "Laserindo Palembang adalah divisi spesialisasi laser cutting dari Sriwijaya Grafika, perusahaan yang bergerak di bidang advertising dan manufaktur signage sejak 2008. Pengalaman itu yang membuat kami memahami bukan hanya cara memotong, tetapi juga bagaimana panel dipasang, dirawat, dan bertahan terhadap cuaca Palembang."
