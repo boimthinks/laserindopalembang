@@ -2,14 +2,14 @@
 title: "Gapura Perumahan Motif Laser Cutting"
 titleSeo: "Gapura Perumahan Motif Laser Cutting untuk Cluster Palembang"
 excerpt: "Panduan gapura perumahan motif laser cutting di Palembang, dari lebar bukaan, jumlah daun, tiang penopang, simulasi biaya, sampai perawatan rel."
-date: "10 Desember 2026"
+date: "11 Desember 2026"
 topik: "panduan"
 imgurl: "/img/blog/gapura-perumahan-motif-laser-cutting-palembang.webp"
 imgalt: "Gapura perumahan dengan dua daun gerbang motif laser cutting di pintu masuk cluster di Palembang"
 imgPrompt: "Photorealistic photo of ##srifika## standing beside a wide two leaf entrance gate with laser cut geometric motif at a housing cluster entrance in Palembang, the gate half open showing the guard post, late afternoon light, material finish compared against ##workshop## reference, documentary photography, sharp detail"
 pengantar: "Gerbang masuk cluster perumahan adalah bangunan pertama yang dilihat calon pembeli, sekaligus pintu yang dibuka tutup ratusan kali sebulan oleh petugas keamanan. Dua peran itu membuat gapura tidak bisa diperlakukan seperti pagar rumah yang diperbesar. Ada hitungan lebar, beban, dan mekanisme yang harus benar sejak awal."
 kesimpulan: "Gapura perumahan yang rapi bukan yang motifnya paling rumit, melainkan yang lebar bukaannya dihitung, tiangnya dicor benar, dan relnya kuat menahan beban harian. Kalau Anda mengelola cluster atau menjadi kontraktor gerbang masuk, kirim ukuran bukaan dan foto lokasi ke WhatsApp 0852-1511-1125. Kami bantu hitung jumlah daun dan kebutuhan rangkanya sebelum masuk produksi."
-published: false
+published: true
 faq:
   - question: "Berapa lebar bukaan ideal untuk gerbang masuk cluster perumahan?"
     answer: "Untuk cluster dengan satu jalur masuk dan keluar, lebar bersih sekitar enam sampai tujuh meter sudah cukup untuk satu mobil berpapasan dengan sepeda motor. Kalau jalurnya dipakai dua mobil berpapasan, lebar bersih minimal delapan meter. Yang sering terlewat adalah ruang simpan daun gerbang saat terbuka, karena rel geser butuh tambahan panjang di sisi kiri atau kanan."
