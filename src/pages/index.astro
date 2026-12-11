@@ -50,9 +50,15 @@ const motifServiceMap: Record<string, string> = {
   'Batik Nusantara': 'partisi',
 };
 
+// Nama motif di halaman ini bisa berbeda dari nama di services.ts yang dipakai
+// route /layanan/[service]/motif/[motif]/. Selaraskan lewat peta ini.
+const motifSlugMap: Record<string, string> = {
+  'Hexagon / Sarang Lebah': 'hexagon',
+};
+
 const topMotifs = motifs.slice(0, 10).map((m) => ({
   ...m,
-  motifSlug: slugifyMotif(m.name),
+  motifSlug: motifSlugMap[m.name] || slugifyMotif(m.name),
   serviceSlug: motifServiceMap[m.name] || 'pagar',
   imagePath: motifImageMap[m.name] || `/img/motif/pagar-${slugifyMotif(m.name)}.webp`,
 }));

@@ -69,14 +69,21 @@ export function applyInternalLinks(body: string, usedLinks: Set<string>): string
     .map((line) => {
       if (/^#{1,6}\s/.test(line)) return line;
 
-      let result = line;
+      // Tautan markdown dan tag HTML yang sudah ada dikunci lebih dulu agar
+      // kata kunci di dalam teks atau URL-nya tidak disisipi tautan baru.
+      const stash: string[] = [];
+      let result = line.replace(/\[[^\]]*\]\([^)]*\)|<[^>]*>/g, (m) => {
+        stash.push(m);
+        return `\u0001${stash.length - 1}\u0001`;
+      });
+
       for (const kw of keywords) {
         if (usedLinks.has(kw)) continue;
         const url = internalLinksMap[kw];
         if (!url) continue;
 
         const escaped = kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        const re = new RegExp(`(?<!\\[)\\b(${escaped})\\b(?![^\\[\\]]*])`, 'i');
+        const re = new RegExp(`(?<!\\[)(?<!\\/)\\b(${escaped})\\b`, 'i');
         const match = re.exec(result);
 
         if (match) {
@@ -86,7 +93,7 @@ export function applyInternalLinks(body: string, usedLinks: Set<string>): string
         }
       }
 
-      return result;
+      return result.replace(/\u0001(\d+)\u0001/g, (_, i) => stash[Number(i)]);
     })
     .join('\n');
 }
