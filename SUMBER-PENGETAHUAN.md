@@ -226,6 +226,10 @@ Setiap artikel harus menyertakan `imgPrompt` yang dirancang untuk menghasilkan g
 
 | Slug | Judul SEO | Tanggal | Topik | Insight Utama |
 | --- | --- | --- | --- | --- |
+| `kanopi-atap-transparan-polycarbonate-palembang` | Kanopi Atap Transparan Polycarbonate untuk Rumah Palembang | 13 Desember 2026 | panduan | Bening meneruskan panas, milky menyebar cahaya; kemiringan minimal lima derajat dan sisi UV wajib menghadap atas. |
+| `renovasi-pagar-besi-lama-palembang` | Kapan Pagar Besi Lama Diperbaiki dan Kapan Diganti Baru | 14 Desember 2026 | tips | Nilai rangka dulu bukan cat; panel motif bisa diganti tanpa membongkar rangka bila rangka masih tegak. |
+| `bangku-taman-planter-plat-laser-cutting-palembang` | Bangku Taman dan Planter Plat Laser Cutting Palembang | 15 Desember 2026 | panduan | Planter wajib berlubang drainase dan dilapisi dalam; motif tidak boleh memutus area tumpu dudukan. |
+| `jasa-tekuk-rol-lipat-plat-besi-palembang` | Jasa Tekuk, Rol, dan Lipat Plat Besi untuk Pagar Palembang | 16 Desember 2026 | panduan | Radius minimal satu sampai dua kali ketebalan; tekuk lebih dulu baru potong motif agar lubang tidak berubah bentuk. |
 | `pagar-minimalis-type-36-sukarami` | Studi Kasus Pagar Laser Cutting Minimalis untuk Rumah Type 36 di Sukarami | 13 Juni 2026 | studi kasus | Motif garis vertikal/geometris terbuka sangat efektif memberikan kesan luas pada lahan terbatas di Palembang. |
 | `akrilik-vs-kaca-kantor` | Kenapa Akrilik Lebih Baik dari Kaca untuk Partisi Kantor — Analisis Ketahanan | 14 Juni 2026 | tips | Akrilik 17x lebih kuat dari kaca dan laser cutting memungkinkan branding logo perusahaan pada partisi. |
 | `harga-laser-cutting-2026` | Panduan Harga Laser Cutting Palembang 2026 — Cara Hitung Per Meter | 15 Juni 2026 | panduan | Transparansi harga (material + jasa + finishing) sangat penting untuk menghindari biaya tersembunyi. |

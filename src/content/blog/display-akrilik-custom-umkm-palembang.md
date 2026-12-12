@@ -2,14 +2,14 @@
 title: "Display Akrilik Custom untuk UMKM"
 titleSeo: "Jasa Potong Akrilik untuk Display Produk UMKM Palembang"
 excerpt: "Cara memesan display akrilik custom untuk UMKM Palembang, dari pilihan ketebalan, sambungan bongkar pasang, grafir logo, sampai simulasi biayanya."
-date: "11 Desember 2026"
+date: "12 Desember 2026"
 topik: "panduan"
 imgurl: "/img/blog/display-akrilik-custom-umkm-palembang.webp"
 imgalt: "Display akrilik bening bertingkat berisi produk UMKM dengan grafir logo di atas meja toko"
 imgPrompt: "Photorealistic photo of ##srifika## arranging small acrylic display stands with clear shelves on a shop counter in Palembang, each stand holding packaged local snacks, soft window light, clean edges of the acrylic visible, material finish compared against ##workshop## reference, documentary photography"
 pengantar: "Pedagang pempek, kopi bubuk, dan kue kering di Palembang makin sering membawa produknya ke bazar dan pameran. Di sana, produk yang sama bisa terlihat mahal atau murahan hanya karena cara menatanya. Display akrilik menjadi pilihan karena ringan dibawa, bening, dan tidak mudah pecah seperti kaca."
 kesimpulan: "Display akrilik yang membantu penjualan bukan yang paling rumit, melainkan yang ukurannya pas dengan produk, tebalnya cukup untuk menahan beban, dan bisa dibongkar agar mudah dibawa. Kalau Anda sedang menyiapkan display untuk bazar atau toko, kirim ukuran produk dan jumlah susunannya ke WhatsApp 0852-1511-1125. Kami bantu hitung ketebalan dan waktu potongnya sebelum produksi."
-published: false
+published: true
 faq:
   - question: "Berapa ketebalan akrilik untuk display produk UMKM?"
     answer: "Untuk display kecil seperti rak kemasan sepuluh kali lima belas sentimeter, akrilik 3 mm sudah cukup. Untuk rak dengan panjang di atas tiga puluh sentimeter atau yang menahan botol, pakai 5 mm. Display yang menahan beban lebih berat seperti wadah kue bertumpuk sebaiknya memakai 8 sampai 10 mm agar tidak melengkung di tengah."

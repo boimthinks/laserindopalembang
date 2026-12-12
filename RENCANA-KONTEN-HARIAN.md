@@ -213,3 +213,19 @@ Setiap kali menjalankan tugas penulisan harian:
 - [x] **Hari 36:** `Pintu Besi Motif Laser Cutting` (Draft: 12 Desember 2026, Slug: `pintu-besi-motif-laser-cutting-palembang`)
   - *Target Keyword:* pintu besi motif laser cutting, pintu laser cutting Palembang, pintu besi minimalis motif
   - *Fokus:* Pintu bukan pagar yang diberi engsel, area motif dibatasi 20 sampai 30 persen dan dijauhkan dari kunci serta handle, rangka hollow 4x4 dengan penguat diagonal, tiga sampai empat engsel bearing, dan karat sisi dalam yang sering tidak dicat.
+
+- [x] **Hari 37:** `Kanopi Atap Transparan Polycarbonate` (Draft: 13 Desember 2026, Slug: `kanopi-atap-transparan-polycarbonate-palembang`)
+  - *Target Keyword:* atap kanopi transparan Palembang, polycarbonate kanopi carport, kanopi bening milky
+  - *Fokus:* Beda bening dan milky terhadap silau serta panas, ketebalan 5 sampai 10 mm menurut jarak gording, kemiringan minimal lima derajat, dan sisi lapisan UV yang wajib menghadap ke atas.
+
+- [x] **Hari 38:** `Renovasi Pagar Besi Lama` (Draft: 14 Desember 2026, Slug: `renovasi-pagar-besi-lama-palembang`)
+  - *Target Keyword:* renovasi pagar besi Palembang, cat ulang pagar besi, ganti panel pagar laser
+  - *Fokus:* Cara menilai karat dengan ketukan dan tusukan, kapan cat ulang cukup, kapan rangka harus diganti, serta opsi ganti panel motif tanpa membongkar rangka.
+
+- [x] **Hari 39:** `Bangku Taman dan Planter Plat` (Draft: 15 Desember 2026, Slug: `bangku-taman-planter-plat-laser-cutting-palembang`)
+  - *Target Keyword:* bangku taman plat laser cutting, planter besi custom Palembang, furnitur luar ruang besi
+  - *Fokus:* Ketebalan plat dan rusuk dudukan, motif yang tidak boleh memutus area tumpu, drainase serta lapisan dalam planter, dan finishing yang menjangkau bagian dalam.
+
+- [x] **Hari 40:** `Jasa Tekuk dan Rol Plat` (Draft: 16 Desember 2026, Slug: `jasa-tekuk-rol-lipat-plat-besi-palembang`)
+  - *Target Keyword:* jasa tekuk plat besi Palembang, rol plat besi, lipat tepi plat laser cutting
+  - *Fokus:* Radius minimal menurut ketebalan, pengaruh arah serat, urutan potong motif versus tekuk, dan arah hadap lipatan yang menentukan umur komponen.

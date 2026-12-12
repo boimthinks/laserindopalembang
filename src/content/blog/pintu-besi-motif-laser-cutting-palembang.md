@@ -9,7 +9,7 @@ imgalt: "Pintu besi motif laser cutting pada rumah di Palembang dengan handle st
 imgPrompt: "Photorealistic photo of ##srifika## testing the handle of a single leaf steel door with laser cut motif installed at a house entrance in Palembang, the door slightly open, smooth painted surface with warm evening light, material finish compared against ##workshop## reference, documentary photography"
 pengantar: "Banyak pemilik rumah di Palembang memesan pagar motif laser cutting, lalu ingin pintunya ikut bermotif. Hasilnya sering mengecewakan karena pintu diperlakukan seperti pagar. Pintu harus rapat, ringan saat dibuka, dan tidak memberi celah untuk meraih kunci dari luar."
 kesimpulan: "Pintu besi motif yang nyaman dipakai adalah pintu yang area motifnya dibatasi, rangkanya kaku, dan engselnya kuat. Motif hanya bagian tampilan, sementara keamanan tetap berasal dari rangka, kunci, dan pengisi di belakang panel. Kalau Anda ingin pintu bermotif menyesuaikan pagar yang sudah ada, kirim ukuran kusen dan foto pagarnya ke WhatsApp 0852-1511-1125."
-published: false
+published: true
 faq:
   - question: "Berapa luas area motif yang aman pada pintu besi?"
     answer: "Kami membatasi area terbuka pada pintu rumah sekitar dua puluh sampai tiga puluh persen dari luas daun, dan menempatkannya di bagian atas atau di panel samping. Area di sekitar kunci, handle, dan engsel harus tetap solid. Motif yang terlalu terbuka membuat pintu terasa seperti teralis dan memudahkan tangan masuk ke dalam."
