@@ -2,14 +2,14 @@
 title: "Harga Kanopi Laser Cutting per Meter"
 titleSeo: "Cara Hitung Harga Kanopi Laser Cutting per Meter Palembang"
 excerpt: "Hitungan harga kanopi laser cutting per meter di Palembang, dari luas atap, pilihan penutup, rangka, panel motif, sampai biaya pasang di lokasi."
-date: "13 Desember 2026"
+date: "14 Desember 2026"
 topik: "panduan"
 imgurl: "/img/blog/harga-kanopi-laser-cutting-per-meter-palembang.webp"
 imgalt: "Kanopi carport dengan panel motif laser cutting di sisi depan rumah di Palembang"
 imgPrompt: "Photorealistic photo of ##srifika## holding a measuring tape under a newly installed carport canopy with a laser cut steel fascia panel at a house in Palembang, afternoon sunlight casting the motif shadow on the floor, clipboard in her other hand, material finish compared against ##workshop## reference, documentary photography, sharp detail"
 pengantar: "Pertanyaan yang paling sering masuk ke WhatsApp kami bukan soal motif, melainkan soal angka. Berapa harga kanopi laser cutting per meter. Jawaban jujurnya bergantung pada tiga hal yang jarang disebut dalam iklan, yaitu luas atap, berat penutup, dan panjang panel motif yang benar-benar terpasang."
 kesimpulan: "Harga kanopi per meter hanya bisa dibandingkan secara adil kalau luas atap, jenis penutup, dan panjang panel motifnya sama. Minta rincian tertulis, bukan satu angka bulat. Kalau Anda sudah punya ukuran lahan dan bayangan jenis atapnya, kirim ke WhatsApp 0852-1511-1125 supaya kami hitung bersama sebelum produksi."
-published: false
+published: true
 faq:
   - question: "Apakah harga kanopi dihitung dari luas atap atau luas panel motif?"
     answer: "Harga terima jadi dihitung dari luas atap karena rangka menopang seluruh bidang itu. Panel motif hanya bagian kecil dari pekerjaan, biasanya dipasang di sisi depan sebagai penutup rangka tepi. Kanopi carport tiga kali enam meter punya luas atap delapan belas meter persegi, sementara panel motifnya bisa hanya tiga sampai empat meter persegi."
