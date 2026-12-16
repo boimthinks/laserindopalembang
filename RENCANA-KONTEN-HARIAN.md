@@ -229,3 +229,15 @@ Setiap kali menjalankan tugas penulisan harian:
 - [x] **Hari 40:** `Jasa Tekuk dan Rol Plat` (Draft: 16 Desember 2026, Slug: `jasa-tekuk-rol-lipat-plat-besi-palembang`)
   - *Target Keyword:* jasa tekuk plat besi Palembang, rol plat besi, lipat tepi plat laser cutting
   - *Fokus:* Radius minimal menurut ketebalan, pengaruh arah serat, urutan potong motif versus tekuk, dan arah hadap lipatan yang menentukan umur komponen.
+
+- [x] **Hari 41:** `Plafon PVC dan Ornamen CNC` (Draft: 17 Desember 2026, Slug: `ornamen-plafon-laser-cutting-pvc-acp-palembang`)
+  - *Target Keyword:* ornamen plafon PVC board, CNC cutting plafon Palembang, jasa potong ACP plafon
+  - *Fokus:* Beda PVC foam board vs ACP untuk panas atap Palembang, ketebalan panel sesuai jarak rangka, penataan backlight LED tanpa hotspot, dan tarif potong CNC router per lembar.
+
+- [x] **Hari 42:** `Wall Panel Dinding WPC CNC` (Draft: 18 Desember 2026, Slug: `wall-panel-dinding-wpc-hmr-cnc-router-palembang`)
+  - *Target Keyword:* wall panel CNC router Palembang, jasa potong HMR dinding, WPC PVC panel dinding
+  - *Fokus:* Perbandingan MDF biasa, HMR hijau, dan WPC/PVC untuk dinding lembap Palembang, batas kedalaman alur maksimal sepertiga ketebalan, pemasangan dengan reng belakang, dan tarif per lembar.
+
+- [x] **Hari 43:** `Kanopi Rangka Hollow Galvanis` (Draft: 19 Desember 2026, Slug: `kanopi-laser-cutting-rangka-hollow-galvanis-wf-palembang`)
+  - *Target Keyword:* rangka kanopi hollow galvanis Palembang, kanopi laser cutting WF, tebal hollow kanopi
+  - *Fokus:* Pemilihan hollow galvanis vs profil baja WF sesuai bentang carport, ketebalan riil vs besi banci, jarak reng, pengelasan dynabolt ke balok beton, dan perlindungan las epoxy zinc-rich.
