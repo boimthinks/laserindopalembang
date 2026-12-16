@@ -2,14 +2,14 @@
 title: "Kanopi Transparan Polycarbonate"
 titleSeo: "Kanopi Atap Transparan Polycarbonate untuk Rumah Palembang"
 excerpt: "Atap transparan polycarbonate untuk kanopi carport dan teras di Palembang: beda bening dan milky, ketebalan, kemiringan, dan cara menahan panas."
-date: "13 Desember 2026"
+date: "16 Desember 2026"
 topik: "panduan"
 imgurl: "/img/blog/kanopi-atap-transparan-polycarbonate-palembang.webp"
 imgalt: "Kanopi carport dengan atap polycarbonate bening bergaris dan rangka besi hitam di rumah Palembang"
 imgPrompt: "Photorealistic photo of ##srifika## standing under a newly installed transparent polycarbonate canopy over a carport in Palembang, steel frame painted matte black, sunlight passing through the double layer sheet and casting soft stripes on the floor, detailed finish compared against ##workshop## reference, documentary photography"
 pengantar: "Kanopi dengan atap seng atau spandek teduh, tetapi ruang di bawahnya menjadi gelap pada siang hari. Untuk carport dan teras, banyak pemilik rumah di Palembang memilih atap transparan agar cahaya tetap masuk sementara kendaraan terlindung dari hujan. Pilihannya bukan tanpa konsekuensi, karena atap bening meneruskan panas yang sama besarnya dengan cahaya yang diteruskan."
 kesimpulan: "Atap transparan polycarbonate cocok untuk carport dan teras yang butuh cahaya, asalkan ketebalan, lapisan pelindung UV, dan kemiringan rangka dihitung sejak awal. Kalau ruang di bawahnya akan dipakai berlama-lama, pilih tipe yang memantulkan panas atau kombinasikan dengan sebagian atap solid. Kirim ukuran area dan foto rangka ke WhatsApp 0852-1511-1125 untuk menghitung kebutuhan lembaran dan titik rangkanya."
-published: false
+published: true
 faq:
   - question: "Apa beda polycarbonate bening dan milky untuk kanopi?"
     answer: "Yang bening meneruskan hampir seluruh cahaya dan pandangan, sehingga di bawahnya tetap terang tetapi panas matahari juga masuk lebih banyak. Yang milky atau opal menyebarkan cahaya sehingga tidak menyilaukan dan mengurangi panas, tetapi pandangan ke atas menjadi buram. Untuk carport, milky umumnya lebih nyaman karena tidak menyilaukan pengemudi saat keluar masuk."
