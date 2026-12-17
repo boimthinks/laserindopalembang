@@ -2,14 +2,14 @@
 title: "Partisi Ruang Tunggu Klinik PVC"
 titleSeo: "Partisi Ruang Tunggu Klinik dari PVC Board di Palembang"
 excerpt: "Panduan partisi ruang tunggu klinik dari PVC board di Palembang, soal tinggi panel, motif antit debu, roda, sudut aman, dan simulasi biayanya."
-date: "14 Desember 2026"
+date: "17 Desember 2026"
 topik: "panduan"
 imgurl: "/img/blog/partisi-ruang-tunggu-klinik-pvc-board-palembang.webp"
 imgalt: "Partisi ruang tunggu klinik dari PVC board bermotif dengan roda di lantai keramik"
 imgPrompt: "Photorealistic photo of ##srifika## checking the rounded edge of a white PVC board partition with a cutout motif in a small clinic waiting area in Palembang, empty chairs lined behind the panel, clean floor, soft daylight from a window, material finish compared against ##workshop## reference, documentary photography, sharp detail"
 pengantar: "Ruang tunggu klinik di Palembang sering hanya selebar tiga meter dan dipakai puluhan orang setiap pagi. Di ruang sekecil itu, partisi bukan hiasan. Fungsinya memisahkan alur pendaftaran, ruang periksa, dan area tunggu tanpa membuat petugas kehilangan pandangan."
 kesimpulan: "Partisi ruang tunggu klinik yang bekerja baik adalah partisi yang tingginya sesuai posisi duduk, permukaannya mudah dilap, sudutnya tumpul, dan rodanya bisa dikunci. Motif hanya membantu sirkulasi udara dan pandangan. Kalau Anda sedang menata ulang ruang tunggu, kirim ukuran ruangan dan denah kursinya ke WhatsApp 0852-1511-1125 supaya jumlah modul bisa dihitung lebih dulu."
-published: false
+published: true
 faq:
   - question: "Mengapa klinik sebaiknya memakai PVC board, bukan MDF?"
     answer: "PVC foam board tidak menyerap air dan tidak menggelembung saat terkena cairan pembersih, sementara MDF akan mengembang di bagian tepi yang tidak tertutup rapat. Ruang tunggu klinik dilap beberapa kali sehari dengan larutan disinfektan. PVC juga tidak disukai rayap dan tidak memiliki rongga yang menahan kelembapan seperti multiplek."
