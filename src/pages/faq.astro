@@ -23,8 +23,6 @@ import { faqGeneral } from '../data/faq';
 
   <div class="py-16">
     <div class="max-w-3xl mx-auto px-4">
-      <Schema type="FAQPage" data={{ questions: faqGeneral }} />
-      
       <div class="space-y-4">
         {faqGeneral.map((item, i) => (
           <details class="group bg-brand-surface-alt rounded-xl border border-zinc-800 open:border-brand-primary/30 open:ring-1 open:ring-brand-primary/10 transition-all">

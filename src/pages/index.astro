@@ -260,7 +260,7 @@ const topMotifs = motifs.slice(0, 10).map((m) => ({
               <img src={m.imagePath} alt={m.name} title={m.name} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
             </div>
             <div class="p-3 text-center">
-              <h4 class="text-sm font-semibold text-white">{m.name}</h4>
+              <h3 class="text-sm font-semibold text-white">{m.name}</h3>
               <span class="text-[10px] text-zinc-500 block">{m.category}</span>
               {m.isPopular && <span class="inline-block mt-1 text-[10px] font-semibold text-brand-accent bg-brand-accent/10 px-2 py-0.5 rounded-full">Populer</span>}
               {m.isTrending && <span class="inline-block mt-1 text-[10px] font-semibold text-brand-primary bg-brand-primary/15 px-2 py-0.5 rounded-full">Tren 2026</span>}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://laserindopalembang.com/sitemap-index.xml
