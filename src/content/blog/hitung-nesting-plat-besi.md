@@ -1,6 +1,6 @@
 ---
 title: "Nesting Plat Besi"
-titleSeo: "Cara Menekan Pemborosan Plat Besi dengan Teknik Nesting Laser Cutting"
+titleSeo: "Cara Menekan Pemborosan Plat Besi dengan Teknik Nesting"
 excerpt: "Beli plat tapi banyak terbuang? Pahami cara kerja software nesting mengatur pola potong laser cutting agar biaya material Anda terpangkas."
 date: "11 Agustus 2026"
 topik: "panduan"

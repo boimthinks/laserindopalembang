@@ -1,6 +1,6 @@
 ---
 title: "Workshop Talang Jambe"
-titleSeo: "Behind The Scene Workshop Talang Jambe — Proses Produksi Laser Cutting"
+titleSeo: "Behind The Scene Workshop Talang Jambe: Proses Produksi"
 excerpt: "Penasaran bagaimana plat besi keras bisa menjadi motif cantik? Mari mampir ke workshop kami di Talang Jambe Palembang."
 date: "16 Juni 2026"
 topik: "kabar"

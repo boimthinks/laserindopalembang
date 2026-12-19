@@ -1,6 +1,6 @@
 ---
 title: "Laser Cutting untuk Interior Rumah"
-titleSeo: "Laser Cutting untuk Interior Rumah, Solusi Dekoratif Tanpa Renovasi Besar"
+titleSeo: "Laser Cutting Interior Rumah: Solusi Tanpa Renovasi Besar"
 excerpt: "Laser cutting tidak melulu untuk pagar dan kanopi. Simak berbagai ide penggunaan motif presisi untuk mempercantik interior rumah Anda."
 date: "7 Agustus 2026"
 topik: "tips"

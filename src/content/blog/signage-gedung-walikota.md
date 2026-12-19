@@ -1,6 +1,6 @@
 ---
 title: "Signage Gedung Walikota"
-titleSeo: "Studi Kasus Signage Huruf Timbul LED Gedung Walikota Palembang"
+titleSeo: "Studi Kasus Signage Huruf Timbul LED Gedung Walikota"
 excerpt: "Dibalik kemegahan huruf timbul Gedung Walikota Palembang. Simak proses produksi dan standar kualitas yang kami terapkan."
 date: "18 Juni 2026"
 topik: "studi kasus"

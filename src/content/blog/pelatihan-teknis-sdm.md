@@ -1,6 +1,6 @@
 ---
 title: "Pelatihan Teknis SDM"
-titleSeo: "Investasi Manusia — Tim Laserindo Palembang Ikuti Sertifikasi Operasional CNC Laser"
+titleSeo: "Tim Laserindo Palembang Ikuti Sertifikasi Operasional CNC"
 excerpt: "Bukan hanya mesin yang baru, tim kami juga baru saja menyelesaikan sertifikasi teknis untuk menjamin kualitas produksi Anda."
 date: "25 Mei 2026"
 topik: "kabar"

@@ -1,7 +1,7 @@
 ---
 title: "Fasad Ruko Basuki Rahmat"
-titleSeo: "Studi Kasus Transformasi Fasad Ruko Modern di Basuki Rahmat Palembang"
-excerpt: "Simak bagaimana ruko lama di jalan protokol Basuki Rahmat berubah menjadi ikonik dengan fasad laser cutting."
+titleSeo: "Studi Kasus Fasad Ruko Modern di Basuki Rahmat Palembang"
+excerpt: "Simak bagaimana ruko lama di jalan protokol Basuki Rahmat Palembang berubah menjadi ikonik dengan fasad laser cutting yang rapi dan modern."
 date: "12 Juni 2026"
 topik: "studi kasus"
 imgurl: "/img/blog/fasad-ruko-basuki-rahmat-palembang.webp"

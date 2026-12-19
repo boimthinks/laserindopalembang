@@ -1,6 +1,6 @@
 ---
 title: "Pentingnya Mockup 3D Pagar"
-titleSeo: "Kenapa Mockup 3D Penting Sebelum Produksi Pagar Laser Cutting"
+titleSeo: "Kenapa Mockup 3D Penting Sebelum Produksi Pagar Laser Cut"
 excerpt: "Mockup 3D bukan sekadar gambar cantik. Simak kenapa visualisasi desain ini penting sebelum pagar laser cutting masuk produksi di workshop kami."
 date: "16 Agustus 2026"
 topik: "tips"

@@ -1,6 +1,6 @@
 ---
 title: "Lama Pengerjaan Pagar"
-titleSeo: "Berapa Lama Pengerjaan Pagar Laser Cutting di Palembang, Simak Tahapannya"
+titleSeo: "Berapa Lama Pengerjaan Pagar Laser Cutting di Palembang"
 excerpt: "Pagar laser cutting jadi berapa lama? Simak tahapan pengerjaan di workshop Talang Jambe, dari survey, desain mockup 3D, produksi, sampai pasang."
 date: "12 Agustus 2026"
 topik: "panduan"

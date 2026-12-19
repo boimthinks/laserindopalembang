@@ -1,6 +1,6 @@
 ---
 title: "Akrilik vs Kaca Kantor"
-titleSeo: "Kenapa Akrilik Lebih Baik dari Kaca untuk Partisi Kantor — Analisis Ketahanan"
+titleSeo: "Akrilik vs Kaca Partisi Kantor: Analisis Ketahanan dan Biaya"
 excerpt: "Bingung memilih antara akrilik atau kaca untuk sekat kantor? Simak analisis mendalam mengenai keamanan dan estetikanya."
 date: "14 Juni 2026"
 topik: "tips"

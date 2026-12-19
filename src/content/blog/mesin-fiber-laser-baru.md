@@ -1,6 +1,6 @@
 ---
 title: "Mesin Fiber Laser Baru"
-titleSeo: "Upgrade Teknologi — Laserindo Palembang Hadirkan Mesin Fiber Laser Berkapasitas Besar"
+titleSeo: "Laserindo Palembang Hadirkan Mesin Fiber Laser Baru"
 excerpt: "Kabar gembira! Kami baru saja mendatangkan mesin fiber laser cutting terbaru untuk meningkatkan kecepatan produksi proyek Anda."
 date: "24 Mei 2026"
 topik: "kabar"

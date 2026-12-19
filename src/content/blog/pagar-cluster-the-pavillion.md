@@ -1,6 +1,6 @@
 ---
 title: "Pagar Cluster The Pavillion"
-titleSeo: "Pagar Laser Cutting CitraGrand City The Pavillion Estetika Rumah Tanpa Kehilangan Privasi"
+titleSeo: "Pagar Laser Cutting CitraGrand City The Pavillion Palembang"
 excerpt: "Ingin rumah cluster tampil estetik namun privasi tetap terjaga? Simak bagaimana pagar laser cutting menjadi solusi di The Pavillion CitraGrand City."
 date: "19 Juni 2026"
 topik: "studi kasus"

@@ -1,6 +1,6 @@
 ---
 title: "3 Solusi Kanopi Palembang Tahan Panas"
-titleSeo: "3 Solusi Kanopi Rumah di Palembang yang Tahan Panas dan Hujan"
+titleSeo: "3 Solusi Kanopi Rumah Palembang Tahan Panas dan Hujan"
 excerpt: "Iklim tropis Palembang menguji daya tahan atap rumah. Ketahui 3 solusi kanopi anti panas dan anti bocor beserta kombinasi atap dan materialnya."
 date: "14 Agustus 2026"
 topik: "tips"

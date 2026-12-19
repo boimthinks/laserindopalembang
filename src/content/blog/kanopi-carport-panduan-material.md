@@ -1,6 +1,6 @@
 ---
 title: "Kanopi Carport Laser Cutting"
-titleSeo: "Kanopi Laser Cutting untuk Carport — Panduan Memilih Motif dan Material di Palembang"
+titleSeo: "Kanopi Laser Cutting Carport: Panduan Motif dan Material"
 excerpt: "Carport adalah area pertama yang terlihat, tapi sering diabaikan. Ketahui cara memilih kanopi laser cutting yang tepat untuk kendaraan dan fasad rumah."
 date: "8 Agustus 2026"
 topik: "panduan"

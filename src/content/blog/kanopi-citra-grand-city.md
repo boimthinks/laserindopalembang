@@ -1,6 +1,6 @@
 ---
 title: "Kanopi Citra Grand City"
-titleSeo: "Studi Kasus Kanopi Mewah Motif Floral di Citra Grand City Palembang"
+titleSeo: "Studi Kasus Kanopi Mewah Motif Floral Citra Grand City"
 excerpt: "Lihat bagaimana kanopi laser cutting mempercantik rumah mewah di Citra Grand City dengan motif floral yang elegan."
 date: "20 Mei 2026"
 topik: "studi kasus"

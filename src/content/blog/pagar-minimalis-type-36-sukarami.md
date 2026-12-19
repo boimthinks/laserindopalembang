@@ -1,6 +1,6 @@
 ---
 title: "Pagar Minimalis Type 36"
-titleSeo: "Studi Kasus Pagar Laser Cutting Minimalis untuk Rumah Type 36 di Sukarami"
+titleSeo: "Pagar Laser Cutting Minimalis Rumah Type 36 di Sukarami"
 excerpt: "Bagaimana rumah type 36 di Sukarami Palembang tampil mewah dengan pagar laser cutting? Simak rahasia pemilihan motif dan warnanya."
 date: "13 Juni 2026"
 topik: "studi kasus"

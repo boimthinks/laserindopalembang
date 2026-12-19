@@ -1,6 +1,6 @@
 ---
 title: "Pagar Kaligrafi Laser Cutting"
-titleSeo: "Pagar Kaligrafi Laser Cutting — Nuansa Islami Modern untuk Hunian Palembang"
+titleSeo: "Pagar Kaligrafi Laser Cutting untuk Hunian Modern Palembang"
 excerpt: "Pagar kaligrafi laser cutting memadukan nilai religius dan estetika modern. Simak pilihan motif, material, dan cara merawatnya di sini."
 date: "9 Agustus 2026"
 topik: "tips"

@@ -1,7 +1,7 @@
 ---
 title: "Motif Islami Masjid dan Mushola"
 titleSeo: "Cutting Plat Motif Islami untuk Masjid dan Mushola Palembang"
-excerpt: "Jasa laser cutting motif Islami untuk masjid dan mushola di Palembang, mulai kaligrafi mihrab, mimbar, sampai partisi aula, lengkap dengan tips material anti karat."
+excerpt: "Jasa laser cutting motif Islami untuk masjid dan mushola di Palembang: kaligrafi mihrab, mimbar, sampai partisi aula, lengkap tips material anti karat."
 date: "18 November 2026"
 topik: "panduan"
 imgurl: "/img/blog/pagar-partisi-motif-islami-masjid-palembang-1_poco.webp"

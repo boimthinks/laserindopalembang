@@ -1,7 +1,7 @@
 ---
 title: "Kelebihan Fasad Ruko Laser"
 titleSeo: "Kelebihan Fasad Laser Cutting untuk Ruko Modern di Palembang"
-excerpt: "Ketahui berbagai kelebihan utama penggunaan fasad laser cutting untuk ruko komersial di Palembang."
+excerpt: "Ketahui berbagai kelebihan utama penggunaan fasad laser cutting untuk ruko komersial di Palembang, dari tampilan, ketahanan, sampai nilai jual."
 date: "20 Juni 2026"
 topik: "tips"
 imgurl: "/img/blog/kelebihan-fasad-ruko.webp"

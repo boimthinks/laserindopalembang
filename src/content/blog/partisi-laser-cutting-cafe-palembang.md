@@ -1,6 +1,6 @@
 ---
 title: "Partisi Laser Cutting Cafe"
-titleSeo: "Studi Kasus Partisi Laser Cutting Cafe Kecil di Palembang — Sekat Ruang Tanpa Merasa Sesak"
+titleSeo: "Partisi Laser Cutting Cafe Kecil di Palembang Tanpa Sesak"
 excerpt: "Cafe kecil butuh pembagian zona tanpa terasa sesak. Ini studi kasus partisi laser cutting dari workshop Talang Jambe, lengkap dengan material dan motif."
 date: "10 Agustus 2026"
 topik: "studi kasus"

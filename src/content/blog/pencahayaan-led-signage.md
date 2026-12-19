@@ -1,6 +1,6 @@
 ---
 title: "Pencahayaan LED Signage"
-titleSeo: "Tips Pencahayaan — Cara Mengatur Lampu LED untuk Signage Laser Cutting"
+titleSeo: "Tips Pencahayaan LED untuk Signage Laser Cutting Palembang"
 excerpt: "Signage cantik tapi tidak terlihat di malam hari? Simak tips mengatur pencahayaan LED agar brand Anda bersinar maksimal."
 date: "28 Mei 2026"
 topik: "tips"

@@ -1,6 +1,6 @@
 ---
 title: "Pagar Motif Songket Palembang"
-titleSeo: "Motif Songket Palembang pada Pagar Laser Cutting — Modernisasi Budaya Lokal"
+titleSeo: "Motif Songket Palembang pada Pagar Laser Cutting Modern"
 excerpt: "Membawa identitas budaya Palembang ke hunian modern. Simak bagaimana motif songket diaplikasikan pada pagar laser cutting."
 date: "17 Juni 2026"
 topik: "tips"

@@ -1,6 +1,6 @@
 ---
 title: "Hitung Kebutuhan Plat"
-titleSeo: "Panduan Cara Menghitung Kebutuhan Plat Besi untuk Pagar Laser Cutting"
+titleSeo: "Cara Menghitung Kebutuhan Plat Besi untuk Pagar Laser Cut"
 excerpt: "Jangan salah beli material! Simak panduan teknis menghitung kebutuhan plat besi agar anggaran Anda tetap efisien."
 date: "22 Mei 2026"
 topik: "panduan"

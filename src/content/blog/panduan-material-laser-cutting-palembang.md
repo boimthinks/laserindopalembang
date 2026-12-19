@@ -1,6 +1,6 @@
 ---
 title: "Panduan Material Laser Cutting"
-titleSeo: "Panduan Lengkap Memilih Material Jasa Laser Cutting di Palembang"
+titleSeo: "Panduan Memilih Material Jasa Laser Cutting di Palembang"
 excerpt: "Panduan memilih bahan terbaik untuk laser cutting di Palembang. Ulasan mesin fiber laser, CNC router, laser CO2 akrilik, dan simulasi tarif resmi 2026."
 date: "13 Oktober 2026"
 topik: "panduan"

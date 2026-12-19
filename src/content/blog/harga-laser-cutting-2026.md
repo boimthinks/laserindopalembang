@@ -1,6 +1,6 @@
 ---
 title: "Harga Laser Cutting 2026"
-titleSeo: "Panduan Harga Laser Cutting Palembang 2026 — Cara Hitung Per Meter"
+titleSeo: "Panduan Harga Laser Cutting Palembang 2026 per Meter"
 excerpt: "Ingin tahu berapa biaya jasa laser cutting di Palembang? Simak rincian harga per meter untuk pagar, kanopi, dan jasa potong plat."
 date: "15 Juni 2026"
 topik: "panduan"

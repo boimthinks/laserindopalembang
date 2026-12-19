@@ -1,6 +1,6 @@
 ---
 title: "Pagar Klasik Geometris Palembang"
-titleSeo: "Pagar Motif Klasik Geometris untuk Perumahan Mewah di Palembang"
+titleSeo: "Pagar Motif Klasik Geometris untuk Perumahan Mewah Palembang"
 excerpt: "Pilihan motif klasik geometris terbaik untuk pagar rumah mewah di Palembang beserta rekomendasi material kokoh dan sistem proteksi anti karat."
 date: "24 Agustus 2026"
 topik: "tips"

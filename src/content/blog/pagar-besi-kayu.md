@@ -1,6 +1,6 @@
 ---
 title: "Kombinasi Plat Besi dan Kayu"
-titleSeo: "Kombinasi Plat Besi dan Kayu Solid untuk Pagar Rumah Modern Palembang"
+titleSeo: "Kombinasi Plat Besi dan Kayu Solid untuk Pagar Modern"
 excerpt: "Pagar besi kayu menghadirkan kesan hangat dan kokoh. Simak teknik sambungan agar kayu awet di iklim Palembang."
 date: "13 Agustus 2026"
 topik: "tips"

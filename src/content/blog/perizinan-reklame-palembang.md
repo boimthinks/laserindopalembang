@@ -1,6 +1,6 @@
 ---
 title: "Izin Reklame Palembang"
-titleSeo: "Panduan Izin Reklame Palembang — Syarat Dokumen dan Biaya Pajak 2026"
+titleSeo: "Panduan Izin Reklame Palembang: Syarat Dokumen dan Biaya"
 excerpt: "Jangan sampai kena segel Satpol PP! Simak panduan lengkap cara mengurus izin reklame dan hitung pajak di Palembang."
 date: "23 Mei 2026"
 topik: "panduan"

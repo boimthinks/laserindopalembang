@@ -1,6 +1,6 @@
 ---
 title: "Kenali Bengkel Laser Cutting Presisi"
-titleSeo: "Cara Kenali Bengkel Laser Cutting yang Benar-Benar Presisi di Palembang"
+titleSeo: "Cara Kenali Bengkel Laser Cutting Presisi di Palembang"
 excerpt: "Cara membedakan bengkel laser cutting yang presisi dari yang asal potong di Palembang, lengkap dengan tanda-tanda yang bisa Anda cek sendiri di lapangan."
 date: "15 Agustus 2026"
 topik: "tips"
