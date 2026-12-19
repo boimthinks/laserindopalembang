@@ -33,6 +33,12 @@ Artikel ini membahas pemilihan atap transparan untuk kanopi rumah dari sisi yang
 
 Ada dua keluarga besar lembaran transparan untuk kanopi. Yang pertama polycarbonate berongga, berupa dua lapisan tipis dengan sekat di antaranya. Yang kedua polycarbonate solid, berupa lembaran pejal seperti kaca tetapi jauh lebih ringan.
 
+| Jenis lembaran | Bobot | Kelebihan | Kekurangan |
+|---|---|---|---|
+| Polycarbonate berongga | Lebih ringan | Lebih murah per meter persegi, rongganya memberi insulasi tambahan | Ujung rongga harus ditutup rapat agar air dan debu tidak masuk |
+| Polycarbonate solid | Lebih berat | Lebih jernih, lebih tahan benturan, tidak punya rongga | Rangka harus lebih kuat |
+| Lembaran bergelombang | Mengikuti ketebalan lembaran | Bisa memakai rangka yang sama dengan atap seng | Pilihan warna lebih terbatas |
+
 Lembaran berongga lebih ringan dan lebih murah per meter persegi. Rongganya memberi insulasi tambahan karena udara di dalam sekat menahan perpindahan panas. Kelemahannya, ujung rongga harus ditutup rapat agar air dan debu tidak masuk.
 
 Lembaran solid lebih jernih, lebih tahan benturan, dan tidak punya rongga yang bisa kemasukan kotoran. Bobotnya lebih besar sehingga rangka harus lebih kuat.

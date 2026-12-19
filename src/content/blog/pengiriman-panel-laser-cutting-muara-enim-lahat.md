@@ -61,6 +61,12 @@ Pembagian modul juga memudahkan perbaikan. Kalau satu modul penyok di kemudian h
 
 Pertanyaan yang sering muncul adalah apakah panel sebaiknya dicat lengkap sebelum dikirim atau tidak.
 
+| Kondisi panel saat dikirim | Kelebihan | Risiko di perjalanan | Saran |
+|---|---|---|---|
+| Mentah tanpa lapisan | Ringan, murah | Karat mulai muncul di permukaan yang lembap | Hanya untuk pengiriman jarak dekat |
+| Sudah cat dasar epoxy | Melindungi besi dari karat dan jadi pegangan cat akhir | Tetap perlu sekat antar panel | Paling aman untuk Muara Enim dan Lahat |
+| Sudah cat akhir lengkap | Siap pasang | Mudah tergores saat bongkar muat, warna sulit disamakan di lokasi | Tidak disarankan untuk jarak jauh |
+
 Untuk jarak jauh, mengirim panel yang sudah dicat akhir sering berisiko. Goresan kecil saat bongkar muat tetap membutuhkan perbaikan cat di lokasi, dan menyamakan warna cat semprot di lokasi dengan cat workshop kadang sulit.
 
 Pilihan yang paling aman adalah mengirim panel yang sudah dibersihkan dan diberi cat dasar epoxy di workshop. Epoxy melindungi besi dari karat selama perjalanan dan memberi pegangan untuk cat akhir. Setelah panel dilas ke rangka di lokasi, barulah cat akhir diaplikasikan secara merata.

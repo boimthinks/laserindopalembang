@@ -75,6 +75,13 @@ Kalau cat akhir dikerjakan di lokasi, kami memilih hari dengan kelembapan rendah
 
 Sebagian pesanan kanopi di kawasan Banyuasin datang dari kavling kebun atau lahan usaha yang bukan bangunan permanen.
 
+| Aspek | Rumah tinggal atau ruko | Kavling kebun atau lahan usaha |
+|---|---|---|
+| Tumpuan rangka | Ditempel ke dinding dan kolom beton bangunan | Rangka mandiri dengan penopang di empat titik |
+| Kedalaman tiang | Sesuai posisi tiang lama dan kondisi tanah | Tiang ditanam lebih dalam karena tanahnya sering lunak |
+| Ketergantungan pada bangunan | Tinggi, memakai balok beton yang ada | Tidak bergantung pada struktur bangunan |
+| Berat rangka | Lebih ringan | Lebih berat di bagian rangka |
+
 Untuk lokasi seperti ini, desain berbeda. Tiang ditanam lebih dalam karena tanahnya sering lunak, dan panel tidak ditempel ke dinding. Rangka dibuat mandiri dengan penopang di empat titik agar bisa berdiri sendiri tanpa balok beton.
 
 Kanopi yang berdiri sendiri lebih berat di bagian rangka, tetapi jauh lebih aman di lokasi yang belum punya struktur bangunan yang bisa menjadi tumpuan.

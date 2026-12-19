@@ -33,6 +33,12 @@ Artikel ini membahas batas tekuk, rol, dan lipat plat, serta urutan kerja yang m
 
 Tekuk, rol, dan lipat sering disebut bergantian, padahal hasilnya berbeda.
 
+| Proses | Bentuk yang dihasilkan | Dipakai untuk | Catatan pengerjaan |
+|---|---|---|---|
+| Tekuk | Lipatan lurus dengan sudut tertentu | Profil rangka, sudut panel, penguat berbentuk U atau Z | Radius mengikuti ketebalan plat |
+| Rol | Lengkungan menerus dengan radius besar | Busur ornamen, lengkung kanopi, pagar gaya klasik | Arah serat mempengaruhi hasil |
+| Lipat | Lipatan sudut kecil, sekitar 90 derajat atau lebih | Menutup tepi plat agar tidak tajam dan terlihat tebal | Biasanya dikerjakan sebelum dirol |
+
 Tekuk menghasilkan lipatan lurus dengan sudut tertentu. Proses ini dipakai untuk membuat profil rangka, sudut panel, dan penguat berbentuk U atau Z.
 
 Rol menghasilkan lengkungan menerus dengan radius besar. Proses ini dipakai untuk busur ornamen, lengkung kanopi, dan komponen pagar bergaya klasik.
@@ -44,6 +50,13 @@ Untuk komponen yang butuh dua proses, misalnya plat yang dilipat tepinya lalu di
 ## Radius dan ketebalan
 
 Setiap ketebalan plat punya radius minimal. Radius yang lebih kecil dari batas itu membuat sisi luar tekukan meregang melewati titik putus material.
+
+| Material | Ketebalan plat | Radius dalam aman |
+|---|---|---|
+| Besi lunak | 1,4 mm | Sekitar 2 sampai 3 mm |
+| Besi lunak | 3 mm | Sekitar 4 sampai 6 mm |
+| Stainless 304 | Sama dengan besi lunak | Lebih besar, dan sudut akhirnya sedikit kembali setelah ditekuk |
+| Aluminium | Sama dengan besi lunak | Lebih lunak tetapi mudah retak pada tekukan tajam |
 
 Sebagai patokan praktis, radius dalam sekitar satu sampai dua kali ketebalan plat masih aman untuk besi lunak. Untuk plat 1,4 mm, radius sekitar dua sampai tiga milimeter. Untuk plat 3 mm, radius sekitar empat sampai enam milimeter.
 

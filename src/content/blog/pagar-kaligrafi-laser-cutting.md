@@ -9,6 +9,17 @@ imgalt: "Pagar Laser Cutting Kaligrafi Nuansa Islami Modern di Palembang"
 imgPrompt: "Photorealistic architectural photography of a luxury house gate in Palembang featuring laser-cut steel with elegant Islamic calligraphy patterns, golden accents, modern mosque silhouette in the background, cinematic sunset lighting, 8k resolution, sharp clean edges."
 pengantar: "Bagi banyak pemilik rumah Muslim, pagar bukan sekadar batas lahan. Ia juga pernyataan selera dan keyakinan. Pagar kaligrafi laser cutting mempertemukan keduanya dalam satu lembar plat besi yang dipotong presisi."
 kesimpulan: "Pagar kaligrafi adalah perpaduan seni, iman, dan ketahanan material yang bisa dinikmati setiap hari. Kalau ingin melihat contoh hasil jadi atau sekadar konsultasi desain, tim Laserindo Palembang siap membantu. Hubungi kami di 0852-1511-1125."
+faq:
+  - question: "Berapa ketebalan plat yang dianjurkan untuk pagar kaligrafi?"
+    answer: "Untuk besi plat (mild steel), ketebalan yang dianjurkan 1.4 sampai 2.0 mm karena paling umum, kuat, dan hemat biaya. Stainless steel 304 memakai 0.8 sampai 1.2 mm, sedangkan stainless 201 sekitar 1.0 sampai 1.4 mm. Rangka penopangnya besi hollow 40x40 atau 40x60."
+  - question: "Apakah pagar kaligrafi laser cutting tetap aman dan tidak mudah patah?"
+    answer: "Selama jembatan huruf dan ujung lancip dirancang benar, pagar tetap kuat. Celah di antara guratan huruf justru menjaga sirkulasi udara dan cahaya, dan teknologi fiber laser memotong lengkung rumit dengan toleransi 0.1 mm sehingga hasilnya rapi tanpa gerinda."
+  - question: "Warna dan finishing apa yang paling cocok untuk pagar kaligrafi di Palembang?"
+    answer: "Pilihan yang paling sering dipesan adalah hitam doff dengan aksen emas, dark bronze, putih susu, dan natural stainless. Finishing memakai epoxy zinc-rich primer lalu powder coating untuk melindungi plat dari karat di iklim lembap Palembang."
+  - question: "Bagaimana cara merawat pagar kaligrafi agar tidak berkarat?"
+    answer: "Bersihkan debu dengan kuas lembut atau lap microfiber setiap dua sampai tiga bulan, cek ujung potongan huruf karena di situ karat biasanya mulai, hindari sabun keras yang mengikis powder coating, dan beri pelumas rutin pada engsel serta kunci."
+  - question: "Apakah desain kaligrafi bisa disesuaikan sebelum dipotong?"
+    answer: "Bisa. Kami menyarankan pembuatan mockup 3D gratis lebih dulu agar Anda melihat bagaimana kaligrafi tampil di gerbang rumah. Setelah desain dan ukuran disetujui, panel diproduksi dengan fiber laser lalu dicat dan dipasang dengan garansi satu tahun."
 ---
 
 ## Kenapa kaligrafi cocok untuk pagar

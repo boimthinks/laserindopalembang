@@ -59,6 +59,14 @@ Tahap ketiga adalah pengecatan. Untuk pagar eksterior, cat dasar anti karat dipe
 
 Ada beberapa kondisi di mana mengganti pagar justru lebih murah dalam hitungan lima tahun.
 
+| Kondisi pagar lama | Tindakan yang masuk akal | Alasan |
+|---|---|---|
+| Keropos hanya di titik kecil, rangka tegak, engsel berfungsi | Cat ulang dengan pembersihan karat sampai logam dasar | Rangka dan engsel masih layak dipakai |
+| Keropos tersebar di lebih dari sepertiga luas rangka | Ganti seluruh pagar | Perbaikan titik demi titik akan berulang setiap tahun |
+| Rangka melengkung karena tertabrak kendaraan | Ganti rangka | Rangka melengkung sulit dikembalikan lurus dan tegangannya tersisa |
+| Ukuran pagar tidak lagi sesuai | Ganti seluruh pagar atau sesuaikan rangka | Halaman ditinggikan atau lebar gerbang ingin diperbesar |
+| Motif sudah tidak sesuai, rangka masih tegak dan kokoh | Ganti panel motif saja | Biaya rangka baru cukup besar |
+
 Pertama, ketika keropos sudah tersebar di lebih dari sepertiga luas rangka. Perbaikan titik demi titik akan berulang setiap tahun.
 
 Kedua, ketika rangka melengkung karena pernah tertabrak kendaraan. Rangka yang sudah melengkung sulit dikembalikan lurus, dan meski bisa ditarik, tegangannya tetap tersisa.

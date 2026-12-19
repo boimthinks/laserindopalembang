@@ -49,6 +49,12 @@ Kami minta ukuran diambil dua kali oleh dua orang berbeda. Selisih kecil sering 
 
 Prabumulih terletak di pedalaman Sumatera Selatan dengan hujan yang cukup sering. Pagar besi di sini harus siap menghadapi lembap hampir sepanjang tahun.
 
+| Ketebalan plat | Karakter | Cocok untuk | Catatan |
+|---|---|---|---|
+| Di bawah 1 mm | Ringan dan murah | Tidak disarankan untuk bidang luar | Mudah bergelombang setelah panas lalu hujan, tidak bisa diperbaiki dengan cat ulang |
+| 1,2 mm | Cukup kaku | Pagar rumah dengan motif sedang | Batas minimal yang kami pakai untuk pagar rumah |
+| 1,4 mm | Kaku dan stabil | Motif garis rapat dan daun pagar lebar | Tidak melengkung saat pengelasan rangka |
+
 Plat di bawah 1 mm terlihat cukup kokoh saat baru dipasang, tetapi setelah beberapa bulan terkena panas lalu hujan, permukaannya mulai bergelombang. Gelombang ini tidak bisa diperbaiki dengan cat ulang.
 
 Untuk motif dengan banyak garis rapat, kami memilih 1,4 mm. Garis yang terlalu tipis pada plat tipis akan melengkung mengikuti panas pengelasan saat rangka dipasang.

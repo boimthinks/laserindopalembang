@@ -33,6 +33,14 @@ Perubahan ini bukan hanya soal penampilan. Motif yang dirancang benar bisa membe
 
 Pagar lipat dan pagar geser sering dianggap sama karena keduanya bisa dibuka lebar. Cara kerjanya berbeda.
 
+| Aspek | Pagar lipat | Pagar geser |
+|---|---|---|
+| Cara bergerak | Melipat seperti akordeon | Bergeser menyamping di atas rel |
+| Ruang simpan | Kecil, tertumpuk di satu sisi | Butuh ruang simpan di kiri atau kanan |
+| Cocok untuk | Ruko berdempetan dengan lahan sempit | Halaman lebar dengan ruang samping cukup |
+| Beban penopang | Ditumpu rel atas dan roda gantung | Ditumpu rel bawah dan roda |
+| Titik perawatan | Rel atas, rel bawah, roda gantung, engsel | Rel bawah dan roda |
+
 Pagar geser bergerak menyamping di atas rel dan membutuhkan ruang simpan di sisi kiri atau kanan. Kalau lahan di sisi ruko sempit, pagar geser tidak punya tempat untuk bersandar.
 
 Pagar lipat melipat dirinya seperti akordeon. Ruang simpan yang dibutuhkan jauh lebih kecil, karena daun tertumpuk di satu sisi dalam keadaan terlipat.

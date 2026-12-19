@@ -9,6 +9,17 @@ imgalt: "Inspeksi ketelitian potongan laser cutting pada plat besi motif di work
 imgPrompt: "Photorealistic close-up of hands in industrial work gloves inspecting a precisely laser-cut steel panel with intricate geometric patterns, a digital caliper measuring the cut edge, clean workshop background in Palembang, orange and dark charcoal color palette, sharp details, 8k resolution, cinematic lighting."
 pengantar: "Harga murah memang menggoda, tapi hasil laser cutting yang tidak presisi baru terlihat jelas setelah pagar terpasang. Bekas potongan kasar, motif yang tidak simetris, sampai panel yang ukurannya beda tipis. Artikel ini membahas tanda-tanda presisi yang bisa Anda cek sendiri sebelum memilih bengkel di Palembang."
 kesimpulan: "Presisi bisa dikenali sebelum Anda membayar penuh, asal tahu apa yang harus dicek. Kunjungi langsung workshop kami di Talang Jambe untuk melihat proses potong dan memegang contoh hasilnya, atau hubungi 0852-1511-1125 untuk konsultasi gratis dan mockup 3D tanpa biaya."
+faq:
+  - question: "Apa tanda pertama bengkel laser cutting yang presisi?"
+    answer: "Tepi potongan halus tanpa gerinda dan tanpa sisa terak di bagian belakang. Kalau tepi terasa kasar saat disentuh atau menyisakan serpihan besi, kemungkinan prosesnya bukan fiber laser atau kualitas mesinnya sudah menurun."
+  - question: "Berapa toleransi pemotongan yang wajar untuk laser cutting?"
+    answer: "Kami memakai acuan toleransi 0.1 mm, artinya selisih ukuran potongan dari gambar desain maksimal 0.1 mm. Anda bisa mengujinya dengan mengukur diameter lubang motif berulang memakai jangka sorong dan memastikan angkanya konsisten."
+  - question: "Kenapa konsistensi motif antar panel penting?"
+    answer: "Dua panel dengan motif sama yang ukurannya beda tipis akan terlihat jelas saat dipasang berdampingan. Caranya mudah dicek: tumpuk dua panel sejenis secara berhadapan, panel presisi akan bertumpuk rapi tanpa selisih milimeter di salah satu sisi."
+  - question: "Apa yang membedakan bengkel serius dari yang asal produksi?"
+    answer: "Bengkel serius menyediakan mockup 3D sebelum produksi dan memberi garansi tertulis minimal satu tahun. Selain itu, rincian biaya tertulis memisahkan harga material, jasa potong, dan finishing, sehingga penawaran bisa dibandingkan secara adil."
+  - question: "Apakah bengkel laser cutting bisa diminta menunjukkan contoh hasil potong?"
+    answer: "Bisa, dan sebaiknya memang diminta. Mintalah contoh potongan terkecil yang pernah dikerjakan, lalu perhatikan tepi dan kerataannya. Di workshop Talang Jambe, setiap panel juga dicek sebelum masuk proses pengelasan."
 ---
 
 ## Bekas potongan yang tidak rata jadi indikator pertama

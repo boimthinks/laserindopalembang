@@ -41,6 +41,12 @@ Mesin CNC router menangani lembaran non-logam berukuran penuh 122 x 244 cm. Baha
 
 Mesin laser CO2 menangani akrilik 2 sampai 10 mm. Panas laser melelehkan tepi potongan sehingga hasilnya bening dan mengkilap tanpa perlu dipoles manual.
 
+| Jenis mesin | Bahan yang ditangani | Ketebalan | Hasil tepi potong |
+|---|---|---|---|
+| Fiber laser | Plat logam: besi, galvanis, stainless, aluminium | 0,6 sampai 12 mm untuk besi dan galvanis, 0,6 sampai 3 mm untuk stainless dan aluminium | Bersih tanpa gerinda karena memakai gas pendukung |
+| CNC router | Lembaran non-logam: ACP, multiplek, MDF, MHR, PVC board | 3 sampai 20 mm, meja penuh 122 x 244 cm | Mengikuti material, bukan pelelehan panas |
+| Laser CO2 | Akrilik | 2 sampai 10 mm | Bening dan mengkilap tanpa dipoles manual |
+
 ## Kenapa pemisahan mesin ini penting bagi pemesan
 
 Pemisahan mesin bukan sekadar urusan teknis internal. Dampaknya langsung ke hasil yang Anda terima.

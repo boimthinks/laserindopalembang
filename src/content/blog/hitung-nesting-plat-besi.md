@@ -9,6 +9,17 @@ imgalt: "Simulasi Software Nesting Plat Besi untuk Efisiensi Laser Cutting Palem
 imgPrompt: "Photorealistic close up shot of a computer monitor displaying CAD CAM automatic nesting layout software with orange cutting paths, set in a modern industrial laser cutting workshop in Palembang, metal sheets in background, cinematic warm lighting, sharp focus, 8k resolution."
 pengantar: "Beli plat besi untuk pagar atau fasad sering membuat kaget saat melihat tumpukan sisa potongan yang tidak terpakai. Padahal, biaya material menyumbang porsi terbesar dari total pesanan laser cutting. Kuncinya ada pada strategi nesting."
 kesimpulan: "Nesting yang rapi adalah pembeda bengkel profesional yang mengutamakan efisiensi biaya Anda. Jika ingin menghitung kebutuhan plat atau melihat simulasi nesting proyek Anda, hubungi tim Laserindo Palembang via WhatsApp di 0852-1511-1125."
+faq:
+  - question: "Berapa ukuran lembaran plat besi standar yang dipakai untuk nesting?"
+    answer: "Plat besi dijual dalam lembaran standar 122 cm x 244 cm. Semua pola potongan disusun di dalam ukuran itu, jadi desain yang mengikuti kelipatan 60 cm, 80 cm, atau 120 cm jauh lebih hemat karena memanfaatkan lebar dan panjang lembaran tanpa banyak sisa."
+  - question: "Apakah nesting otomatis benar-benar mengurangi biaya dibanding potong manual?"
+    answer: "Ya, karena pemborosan bahan berkurang. Potong manual tanpa susun efisiensinya sekitar 60 sampai 70 persen, nesting manual di CAD sekitar 75 sampai 82 persen, sedangkan auto-nesting CAD/CAM mencapai 88 sampai 95 persen. Selisih itulah yang memangkas kebutuhan lembar plat."
+  - question: "Teknik apa saja yang dipakai agar sisa potongan tetap termanfaatkan?"
+    answer: "Software nesting memutar motif pada sudut bebas agar saling mengisi, memakai common line cutting untuk dua panel bersebelahan, menambahkan micro-joint agar komponen kecil tidak jatuh saat dipotong, dan mengisi rongga motif dengan partisi kecil atau ornamen sekunder."
+  - question: "Apakah saya bisa melihat simulasi nesting sebelum produksi dimulai?"
+    answer: "Bisa. Kami menyediakan mockup 3D gratis dan layout penataan bahan di awal, sehingga Anda tahu persis berapa lembar plat yang dibutuhkan sebelum proses potong berjalan di workshop Sukarami."
+  - question: "Bagaimana cara memesan agar biaya material pagar lebih hemat?"
+    answer: "Rancang pagar dalam modul berbasis ukuran plat standar, gabungkan pesanan besar dengan komponen kecil seperti plat nomor rumah atau kisi ventilasi, lalu minta bukti simulasi nesting dari bengkel. Kirim ukuran bukaan dan foto tampak depan ke WhatsApp 0852-1511-1125 untuk dihitung bersama."
 ---
 
 ## Masalah klasik sisa plat yang jarang diperhatikan

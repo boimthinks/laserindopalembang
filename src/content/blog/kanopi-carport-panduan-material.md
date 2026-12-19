@@ -9,6 +9,17 @@ imgalt: "Kanopi carport laser cutting dengan motif geometris pada rumah di Palem
 imgPrompt: "Modern house in Palembang with a carport roofed by laser-cut steel panels in a geometric pattern, a car parked underneath, warm tropical afternoon light casting patterned shadows on the carport floor, palm trees in the background, photorealistic architectural photography, 8k resolution."
 pengantar: "Carport sering dianggap area seadanya, padahal itu bagian pertama rumah yang terlihat dari jalan. Kanopi laser cutting mengubahnya menjadi lebih teduh dan lebih menarik. Di Palembang, pemilihan material dan motif yang tepat menentukan berapa lama kanopi itu bertahan."
 kesimpulan: "Kanopi carport yang baik tidak harus mahal, yang penting materialnya sesuai dan motifnya mendukung kenyamanan. Tim Laserindo Palembang siap survey lokasi, membuat mockup 3D gratis, dan memasang kanopi dengan garansi 1 tahun. Hubungi kami di 0852-1511-1125."
+faq:
+  - question: "Berapa ukuran rangka dan ketebalan plat untuk kanopi carport?"
+    answer: "Struktur rangka memakai besi hollow galvanis ukuran 50x100 atau 40x80 sesuai bentang yang ditopang. Panel motif memakai plat besi 1,2 sampai 1,5 mm agar cukup kaku dan tidak mudah bergelombang. Tinggi kanopi sekitar 2,5 sampai 3 meter di sisi terendah."
+  - question: "Atap apa yang paling cocok di atas panel kanopi laser cutting?"
+    answer: "Pilihannya polycarbonate untuk area teras dan carport standar, kaca tempered untuk rumah mewah, atau spandek dan alderon yang kedap air dengan harga bersahabat. Panel laser cutting bukan penutup rapat, jadi tetap butuh lapisan atap di atasnya agar air tidak masuk."
+  - question: "Apakah kanopi laser cutting tetap teduh walau motifnya berlubang?"
+    answer: "Tetap teduh karena fungsi utama penutup dipegang atap di atas panel. Motif yang terlalu rapat membuat area di bawahnya gelap, sedangkan motif terlalu lebar mengurangi kesan teduh dan melemahkan panel secara struktur, jadi rongganya perlu diseimbangkan."
+  - question: "Bagaimana finishing agar kanopi tidak cepat berkarat di Palembang?"
+    answer: "Plat dibersihkan dari minyak, diberi lapisan epoxy primer, lalu ditutup cat PU atau powder coating. Untuk carport yang terkena matahari langsung, powder coating biasanya lebih awet. Cat tanpa primer akan mudah mengelupas dalam hitungan bulan."
+  - question: "Berapa kisaran harga kanopi laser cutting per meter persegi?"
+    answer: "Kisaran kanopi jadi plus pemasangan adalah Rp 900.000 sampai Rp 3.500.000 per meter persegi. Angka dipengaruhi luas area, bentang rangka, ketebalan plat, jenis atap pelindung, dan kerumitan motif termasuk desain custom."
 ---
 
 ## Mulai dari kebutuhan, bukan dari gaya
