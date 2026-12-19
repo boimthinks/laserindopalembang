@@ -71,7 +71,7 @@ Single source of truth for all contact, social, address & brand data.
 |-----------|-------|
 | `BaseLayout.astro` | Global HTML shell, fonts (Oxanium + Plus Jakarta Sans), SEO Head, Schema |
 | `SEOHead.astro` | Per-page meta/title/description/OG image |
-| `Schema.astro` | JSON-LD (WebSite, Organization, LocalBusiness, FAQ, Article, Service, Product, BreadcrumbList) |
+| `Schema.astro` | JSON-LD (WebSite, Organization, LocalBusiness, Article, Service, Product, BreadcrumbList) tanpa FAQPage |
 | `Header.astro` | Nav + mobile hamburger menu (dark bg, orange accent), inline SVG logo |
 | `Footer.astro` | Contact, social links, address (dark bg, all text zinc-400 except h4 white) |
 | `CTABanner.astro` | WhatsApp CTA strip |
@@ -222,3 +222,31 @@ No external image file for logo.
 - **Target Path:** `https://github.com/boimthinks/laserindopalembang`
 - **Branch produksi:** `master` (bukan `main`). Remote HEAD mengarah ke `master`.
 - **Catatan & Metode:** Deploy via git commit & push origin master. JANGAN gunakan skill cpanel-domainesia!
+
+---
+
+## Standar Wajib Artikel dan Draft (rujukan AGENTS.md induk)
+
+Berlaku untuk semua artikel dan draft di project ini. Rujukan lengkap:
+`AGENTS.md` induk bagian `Standar Wajib Artikel dan Draft`.
+
+- Draft baru wajib `draft: true`; jangan ubah manual, terbitkan lewat
+  `python3 _workflow/terbit.py terbit --site laserindopalembang.com`.
+- Judul SEO 50-60 karakter, description/meta 110-160 karakter, tanpa em dash,
+  en dash, emoji, atau pola AI. Semua fakta dari `SUMBER-PENGETAHUAN.md`.
+- Gambar lokal `.webp` dengan nama file = slug artikel; `imgPrompt` bahasa
+  Inggris satu paragraf sesuai placeholder `##srifika##` dan `##workshop##`.
+- Artikel pilar (>=600 kata, intent komersial) wajib punya minimal satu tabel
+  komparasi markdown (3-4 kolom, baris `|---|`) dan blok FAQ minimal 3
+  pertanyaan (disarankan 4-6) sejak tahap draft, bukan menunggu terbit.
+- FAQ project ini: frontmatter `faq` array `{ question, answer }` minimal 3
+  butir (disarankan 4-6), dirender komponen blog. `FAQPage` JSON-LD DILARANG
+  ditambahkan.
+- Audit wajib sebelum draft dianggap selesai (dari folder induk):
+  `python3 _workflow/audit_pilar.py --draft --site laserindopalembang.com --rinci`,
+  `python3 _workflow/audit_teknis.py --site laserindopalembang.com --rinci`,
+  `python3 _workflow/cek_tautan.py --site laserindopalembang.com`,
+  `python3 _workflow/status.py --stok`. Wajib 0 kurang tabel/FAQ, 0 judul
+  kembar, 0 judul/description di luar rentang, 0 tautan internal rusak.
+  Gambar yang belum ada dicatat menunggu Fase B.
+- Wajib lolos enam butir Gerbang Kepatuhan Spam Google di `AGENTS.md` induk.
