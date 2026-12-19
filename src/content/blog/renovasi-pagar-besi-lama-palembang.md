@@ -2,14 +2,14 @@
 title: "Renovasi Pagar Besi Lama"
 titleSeo: "Kapan Pagar Besi Lama Diperbaiki dan Kapan Diganti Baru"
 excerpt: "Pagar besi lama di Palembang sering masih kuat tetapi kalah tampilan. Panduan menilai karat, engsel, dan motif sebelum memutuskan cat ulang atau ganti."
-date: "14 Desember 2026"
+date: "20 Desember 2026"
 topik: "tips"
 imgurl: "/img/blog/renovasi-pagar-besi-lama-palembang.webp"
 imgalt: "Pagar besi lama dengan karat di bagian bawah sedang diperiksa sebelum dicat ulang di Palembang"
 imgPrompt: "Photorealistic photo of ##srifika## inspecting an old wrought iron gate in front of a Palembang house, pointing at rust spots near the bottom rail and a slightly sagging hinge, paint peeling on the panel, tools and sandpaper on the ground, finish compared against ##workshop## reference, documentary photography"
 pengantar: "Pagar besi di rumah Palembang banyak yang sudah berumur lebih dari sepuluh tahun. Sebagian masih kokoh, sebagian mulai miring karena engsel longgar. Pertanyaannya selalu sama: cukup dicat ulang, atau perlu diganti seluruhnya. Jawabannya bergantung pada tiga hal, yaitu kondisi rangka, kondisi engsel, dan selera pemilik terhadap motif."
 kesimpulan: "Pagar lama yang masih tegak dan engselnya sehat hampir selalu lebih murah dicat ulang daripada diganti. Pagar yang sudah miring, keropos di sambungan, atau motifnya sudah tidak sesuai sebaiknya diganti, karena perbaikan berulang biayanya mendekati harga pagar baru. Sebelum memutuskan, kirim foto bagian bawah pagar dan engselnya ke WhatsApp 0852-1511-1125 agar bisa diperkirakan mana yang lebih masuk akal."
-published: false
+published: true
 faq:
   - question: "Bagaimana cara tahu pagar besi masih kuat atau sudah keropos?"
     answer: "Ketuk pelan batang dan rangkanya dengan ujung obeng. Bunyi nyaring menandakan besi masih padat, bunyi berat dan berongga menandakan bagian dalam sudah berkarat. Periksa juga sambungan las di dekat lantai, karena bagian itu paling sering keropos dan paling sulit dilihat."
