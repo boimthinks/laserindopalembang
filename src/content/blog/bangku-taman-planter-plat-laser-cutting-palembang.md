@@ -2,14 +2,14 @@
 title: "Bangku Taman dan Planter Plat"
 titleSeo: "Bangku Taman dan Planter Plat Laser Cutting Palembang"
 excerpt: "Bangku taman dan planter plat besi potong laser untuk kafe dan taman kota di Palembang: ketebalan plat, dudukan, drainase, dan perawatan karat."
-date: "15 Desember 2026"
+date: "21 Desember 2026"
 topik: "panduan"
 imgurl: "/img/blog/bangku-taman-planter-plat-laser-cutting-palembang.webp"
 imgalt: "Bangku taman berbahan plat besi motif laser cutting dengan planter tanaman di area kafe Palembang"
 imgPrompt: "Photorealistic photo of ##srifika## checking a laser cut steel bench and matching planter box in an outdoor cafe courtyard in Palembang, geometric perforated pattern on the backrest, tropical plants inside the planter, morning light, finish inspected against ##workshop## reference, documentary photography"
 pengantar: "Kafe dan taman kota di Palembang makin sering memakai furnitur luar ruang berbahan plat besi. Selain kuat, plat bisa dipotong motif sehingga bangku dan planter tampil sebagai satu kesatuan. Masalahnya, furnitur luar ruang di Palembang menghadapi hujan deras, matahari terik, dan kelembapan tinggi sepanjang tahun."
 kesimpulan: "Bangku dan planter plat yang bertahan lama bergantung pada tiga hal: ketebalan plat yang cukup untuk menahan beban, drainase pada planter, dan finishing yang menutup seluruh permukaan termasuk bagian dalam. Kalau Anda menyiapkan area luar ruang untuk kafe atau taman, kirim gambar denah dan jumlah unit ke WhatsApp 0852-1511-1125 untuk menghitung bahan dan waktu potongnya."
-published: false
+published: true
 faq:
   - question: "Berapa ketebalan plat untuk bangku taman yang dipakai umum?"
     answer: "Untuk bangku dengan rangka plat, ketebalan 1,4 sampai 2 mm sudah memadai karena beban ditopang rangka, bukan hanya permukaan dudukan. Bagian dudukan yang langsung menerima beban sebaiknya memakai plat lebih tebal atau diberi rusuk di bawahnya agar tidak melendut setelah lama dipakai."
