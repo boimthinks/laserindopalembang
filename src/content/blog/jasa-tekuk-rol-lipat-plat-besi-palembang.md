@@ -2,14 +2,14 @@
 title: "Jasa Tekuk dan Rol Plat"
 titleSeo: "Jasa Tekuk, Rol, dan Lipat Plat Besi untuk Pagar Palembang"
 excerpt: "Tekuk, rol, dan lipat plat besi untuk pagar, kanopi, dan ornamen di Palembang. Batas tekukan, radius minimal, dan pengaruhnya ke kekuatan komponen."
-date: "16 Desember 2026"
+date: "23 Desember 2026"
 topik: "panduan"
 imgurl: "/img/blog/jasa-tekuk-rol-lipat-plat-besi-palembang.webp"
 imgalt: "Plat besi ditekuk dan dirol membentuk lengkungan untuk komponen pagar di workshop Palembang"
 imgPrompt: "Photorealistic photo of ##srifika## inspecting a bent steel plate component on a workbench in Palembang, curved profile for a gate ornament, caliper in hand checking the radius, bending marks visible on the metal, finish compared against ##workshop## reference, documentary photography"
 pengantar: "Komponen pagar dan kanopi yang terlihat mulus jarang lahir dari plat datar saja. Ada bagian yang harus ditekuk untuk membuat profil, dirol untuk membentuk lengkungan, atau dilipat untuk menutup tepi agar tidak tajam. Pekerjaan ini menentukan apakah hasil akhirnya rapi atau justru meninggalkan bekas yang sulit ditutup cat."
 kesimpulan: "Tekuk, rol, dan lipat plat punya batas yang ditentukan oleh jenis material, ketebalan, dan radius yang diminta. Radius terlalu kecil membuat plat retak, sementara tekukan pada satu garis berulang membuat bagian itu kaku dan rapuh. Kalau Anda punya gambar komponen yang butuh tekukan, kirim detail radius dan ketebalannya ke WhatsApp 0852-1511-1125 untuk diperiksa sebelum potong."
-published: false
+published: true
 faq:
   - question: "Berapa radius tekukan minimal untuk plat besi 1,4 mm?"
     answer: "Untuk plat besi lunak 1,4 mm, radius dalam sekitar satu sampai dua kali ketebalan plat masih aman. Kalau radiusnya lebih kecil dari itu, permukaan luar tekukan akan meregang berlebihan dan muncul retak halus yang tidak terlihat sebelum dicat. Untuk stainless, radius yang dibutuhkan biasanya lebih besar karena materialnya lebih kaku."
