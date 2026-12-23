@@ -2,14 +2,14 @@
 title: "Plafon PVC dan Ornamen CNC"
 titleSeo: "Ornamen Plafon Laser Cutting PVC Board dan ACP di Palembang"
 excerpt: "Ornamen plafon laser cutting berbahan PVC board dan ACP untuk ruang tamu dan masjid di Palembang. Tebal panel, bobot rangka, dan pola pencahayaan."
-date: "17 Desember 2026"
+date: "24 Desember 2026"
 topik: "panduan"
 imgurl: "/img/blog/ornamen-plafon-laser-cutting-pvc-acp-palembang.webp"
 imgalt: "Panel ornamen plafon berlubang dari PVC board putih terpasang dengan lampu tersembunyi di workshop Palembang"
 imgPrompt: "Photorealistic photo of ##srifika## inspecting a white PVC board perforated ceiling ornament panel laid across an inspection table in ##workshop##, Palembang, backlit glow testing behind the geometric pattern, tape measure in hand, realistic documentary photography"
 pengantar: "Plafon bermotif yang dilihat dari bawah tampak ringan dan rapi, tetapi pekerjaannya ditentukan oleh tiga angka yang sering dilewati saat memesan: ketebalan panel, jarak gantungan rangka, dan jarak ke lampu di atasnya. Kalau salah satu luput, panel yang baru beberapa bulan terpasang mulai melendut di tengah atau menampakkan garis sambungan yang kasar."
 kesimpulan: "Ornamen plafon berbahan PVC board atau ACP tetap ringan dan rata bertahun-tahun bila ketebalan panel sesuai jarak gantungan rangka dan pencahayaan di belakangnya memakai diffuser, bukan titik lampu telanjang. Kirim ukuran bidang plafon beserta foto kondisi rangka ke WhatsApp 0852-1511-1125 untuk dicek ketebalan panel dan modul potongnya sebelum produksi."
-published: false
+published: true
 faq:
   - question: "Pilih PVC board atau ACP untuk ornamen plafon rumah di Palembang?"
     answer: "Untuk ruang tamu, kamar, atau aula ber-AC dengan kelembapan terkendali, PVC board tebal 5 sampai 8 mm lebih ekonomis dan mudah dicat duco putih. Untuk area semi terbuka seperti teras atau selasar masjid yang terkena uap hujan dan panas atap, ACP 3 atau 4 mm jauh lebih tahan muai dan tidak melengkung."
